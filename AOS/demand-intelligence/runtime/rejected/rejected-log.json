@@ -6556,6 +6556,262 @@
         "llm"
       ],
       "reason": "Weak/insufficient relevance signal (matched: llm; Healthcare role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0483",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Account Manager â Environmental Analytical Services",
+      "organisation": "SGS",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0484",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
+      "organisation": "AbbVie",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0485",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Clinical Account Executive, Oncology - New Jersey",
+      "organisation": "AbbVie",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-new-jersey-abbvie-1138250",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0486",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal AI translation architect 200 languages Rust",
+      "organisation": "Travoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+      "relevanceScore": 12,
+      "categoriesMatched": [
+        "llm",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm, rag; no penalties)."
+    },
+    {
+      "id": "rej-0487",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Commercial Business Development Manager - Syringes",
+      "organisation": "Gerresheimer",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0488",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Commercial Counsel - Germany",
+      "organisation": "ElevenLabs",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
+      "relevanceScore": 24,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0489",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Talent Operations Specialist",
+      "organisation": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0490",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Logistics Analyst",
+      "organisation": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0491",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "organisation": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0492",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "organisation": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0493",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Data Engineer - Real Estate",
+      "organisation": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0494",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Data Engineer - Real Estate - Brazil",
+      "organisation": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0495",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Lead Product Manager, Financial Institutions",
+      "organisation": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0496",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+      "organisation": "Hopper",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0497",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "organisation": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0498",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Data Engineer",
+      "organisation": "Lemon.io",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "aiContext",
+        "deploymentContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, deploymentContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0499",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Demo Specialist I",
+      "organisation": "HighLevel",
+      "url": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0500",
+      "dateRejected": "2026-11-29",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Manager II",
+      "organisation": "HighLevel",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; no penalties)."
     }
   ]
 }

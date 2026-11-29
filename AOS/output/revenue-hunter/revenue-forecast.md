@@ -1,6 +1,6 @@
 # Revenue Forecast
 
-**Generated:** 2026-11-28
+**Generated:** 2026-11-29
 **Method:** `revenue-forecasting-engine.md`
 
 ---
