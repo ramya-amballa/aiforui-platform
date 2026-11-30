@@ -6812,6 +6812,138 @@
         "complianceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0501",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Field Service Engineer - Glasgow",
+      "organisation": "Tomra",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0502",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Field Service Engineer - Derby",
+      "organisation": "Tomra",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0503",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Field Service Engineers Midlands",
+      "organisation": "Tomra",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0504",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Fieldglass/Beeline/VNDLY Technology Consultant",
+      "organisation": "Allegis Global Solutions",
+      "url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0505",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Payroll Director, Americas",
+      "organisation": "NielsenIQ",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
+      "relevanceScore": 31,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0506",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Backend Architect â Rust & Distributed Systems",
+      "organisation": "Travoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0507",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Specialty Representative, Gastroenterology - Mobile, AL",
+      "organisation": "AbbVie",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-gastroenterology-mobile-al-abbvie-1138337",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0508",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Specialty Representative, Migraine - Brooklyn North, NY",
+      "organisation": "AbbVie",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-migraine-brooklyn-north-ny-abbvie-1138336",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0509",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Specialty Representative, Urology, Oncology & Gynecology - Los Angeles, S.",
+      "organisation": "AbbVie",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-urology-oncology-gynecology-los-angeles-s-abbvie-1138335",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0510",
+      "dateRejected": "2026-11-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+      "organisation": "Truelogic Software",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }
