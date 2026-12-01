@@ -6944,6 +6944,102 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0511",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Pipeline - Account Executive, Commercial, Northwest France (Lille)",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-pipeline-account-executive-commercial-northwest-france-lille-everpure-1138362",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0512",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Mid-Market Account Manager (German Speaking)",
+      "organisation": "Vonage",
+      "url": "https://remoteOK.com/remote-jobs/remote-mid-market-account-manager-german-speaking-vonage-1138361",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0513",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "GTM Lead - Outbound & Prospecting",
+      "organisation": "ElevenLabs",
+      "url": "https://remoteOK.com/remote-jobs/remote-gtm-lead-outbound-prospecting-elevenlabs-1138360",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: AI Agents) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0514",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Director of Clinical Operations (West Coast) - Remote",
+      "organisation": "M3USA",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0515",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal AI Architect â OleOle",
+      "organisation": "Travoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0516",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Project Manager, Market Research (Remote)",
+      "organisation": "M3USA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0517",
+      "dateRejected": "2026-12-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Leadership Recruiter, R&D",
+      "organisation": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
     }
   ]
 }
