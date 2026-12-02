@@ -7040,6 +7040,264 @@
         "governanceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0518",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Engagement Manager, Medicaid Analytics",
+      "organisation": "Arcadia",
+      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "consultingContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0519",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Customer Support Specialist (Bilingual/Spanish)",
+      "organisation": "Super Dispatch",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0520",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "L2 NOC Network Engineer",
+      "organisation": "Anovia",
+      "url": "https://remoteOK.com/remote-jobs/remote-l2-noc-network-engineer-anovia-1138412",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0521",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Product Designer, Design Systems",
+      "organisation": "Luxury Presence",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0522",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Manager of Solutions Architecture",
+      "organisation": "Semgrep",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0523",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+      "organisation": "Rubrik Job Board",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-sales-specialist-cloud-dach-rubrik-job-board-1138389",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0524",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Customer Success Manager",
+      "organisation": "Abnormal",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0525",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Data Scientist - Core Revenue Retention",
+      "organisation": "HighLevel",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0526",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Compliance Engineer",
+      "organisation": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
+      "relevanceScore": 38,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext",
+        "requiredSkills",
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext, requiredSkills, roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0527",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+      "organisation": "Luxury Presence",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0528",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Public Sector Partnerships - Australia",
+      "organisation": "ElevenLabs",
+      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-australia-elevenlabs-1138376",
+      "relevanceScore": 40,
+      "categoriesMatched": [
+        "aiGovernance",
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiGovernance, companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0529",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Customer Success Manager",
+      "organisation": "Ping Identity",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "consultingContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0530",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Software Engineer in Test",
+      "organisation": "Veeva Systems",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: roleResponsibilities; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0531",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Underwriting Consultant",
+      "organisation": "Protective Life",
+      "url": "https://remoteOK.com/remote-jobs/remote-underwriting-consultant-protective-life-1138372",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0532",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Underwriting Consultant",
+      "organisation": "Protective Life",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-underwriting-consultant-protective-life-1138371",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0533",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior BI Specialist (Sigma Computing) - R01574344",
+      "organisation": "Brillio",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-bi-specialist-sigma-computing-r01574344-brillio-1138370",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext, rag; no penalties)."
+    },
+    {
+      "id": "rej-0534",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Accountant (R14389)",
+      "organisation": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0535",
+      "dateRejected": "2026-12-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior District Manager",
+      "organisation": "Snowflake",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-district-manager-snowflake-1138366",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }
