@@ -1,6 +1,6 @@
 # Revenue Dashboard
 
-**Date:** 2026-12-02
+**Date:** 2026-12-04
 
 ## Pipeline at a Glance
 
@@ -40,9 +40,10 @@
 
 | Item | Organisation | Last Touch | Days Stalled |
 |---|---|---|---|
-| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 73 |
-| IT Manager | 1mind | 2026-11-21 | 8 |
-| Sr. Security Operations Manager | Carrot | 2026-11-22 | 8 |
+| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 75 |
+| IT Manager | 1mind | 2026-11-21 | 10 |
+| Sr. Security Operations Manager | Carrot | 2026-11-22 | 10 |
+| Knowledge Engineer | Jobgether | 2026-11-26 | 6 |
 
 ## Won / Lost This Week
 
