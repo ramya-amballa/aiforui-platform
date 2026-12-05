@@ -1,6 +1,6 @@
 # CEO Daily Report
 
-**Date:** 2026-12-04
+**Date:** 2026-12-05
 
 ## Executive Summary
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**1898 artifact(s)** indexed across 16 employee(s) — last built 2026-12-04T01:17:32.075930+00:00.
+**1912 artifact(s)** indexed across 16 employee(s) — last built 2026-12-05T08:10:54.299136+00:00.
 
 ## Revenue Impact
 

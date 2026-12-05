@@ -1,6 +1,6 @@
 # CEO Monthly Business Review
 
-**Generated:** 2026-12-04
+**Generated:** 2026-12-05
 **Window:** trailing 30 days, regenerated every run
 
 **Opportunities found this period:** 3
