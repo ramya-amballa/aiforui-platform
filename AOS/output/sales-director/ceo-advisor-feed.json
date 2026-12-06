@@ -62,6 +62,19 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0004-jobgether-knowledge-engineer-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0004-jobgether-knowledge-engineer-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0004-jobgether-knowledge-engineer-client-outreach.md"
+    },
+    {
+      "opportunityId": "opp-0005",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "organisation": "Lattice",
+      "status": "Needs Review",
+      "qualificationVerdict": "Consider",
+      "qualificationScore": 6.0,
+      "packagePath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-client-outreach.md"
     }
   ]
 }

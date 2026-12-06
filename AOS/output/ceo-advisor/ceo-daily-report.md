@@ -1,6 +1,6 @@
 # CEO Daily Report
 
-**Date:** 2026-12-05
+**Date:** 2026-12-06
 
 ## Executive Summary
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**1912 artifact(s)** indexed across 16 employee(s) — last built 2026-12-05T08:10:54.299136+00:00.
+**1935 artifact(s)** indexed across 16 employee(s) — last built 2026-12-06T07:55:37.266194+00:00.
 
 ## Revenue Impact
 
@@ -75,6 +75,7 @@ Explicitly not worth today's time:
 - **IT Manager (1mind)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Sr. Security Operations Manager (Carrot)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Knowledge Engineer (Jobgether)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
+- **Senior GRC & Customer Trust Engineer (Lattice)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 
 ## Weekly Strategic Recommendation
 

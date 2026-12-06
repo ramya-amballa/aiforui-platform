@@ -111,6 +111,30 @@
         "The ADGL Methodology",
         "Executive Capability Overview"
       ]
+    },
+    "opp-0005": {
+      "opportunityId": "opp-0005",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "organisation": "Lattice",
+      "dateMapped": "2026-12-06",
+      "notApplicable": false,
+      "notApplicableReason": null,
+      "primaryService": "AI Deployment Governance (ADGL)",
+      "primaryServiceReason": "ADGL/AI Deployment Governance domainTag",
+      "secondaryServices": [
+        "AI Governance Operating Model",
+        "AI Control Library",
+        "Fractional Governance Support"
+      ],
+      "recommendedEngagementType": "Advisory engagement",
+      "estimatedProjectSize": "Large",
+      "projectSizeBasis": "heuristic-estimate",
+      "recommendedProposalTemplate": "technology-risk-proposal-template.md",
+      "crossSellOpportunities": [
+        "Executive Workshop",
+        "The ADGL Methodology",
+        "Executive Capability Overview"
+      ]
     }
   }
 }

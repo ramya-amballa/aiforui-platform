@@ -1,6 +1,6 @@
 # AOS Executive Dashboard
 
-**Generated:** 2026-12-05
+**Generated:** 2026-12-06
 
 *Read-only view over `demand-intelligence/opportunity-schema.json`, `08-Revenue-Hunter/pipeline.json` and `06-CRM/company-intelligence.json`. Regenerate with `python3 runtime/generate.py`; do not hand-edit.*
 
@@ -8,9 +8,9 @@
 
 ## Revenue
 
-- **Total pipeline value:** 0 (4 item(s) not yet estimated, excluded)
+- **Total pipeline value:** 0 (5 item(s) not yet estimated, excluded)
 - **Expected revenue (probability-weighted):** 0
-- **Active opportunities:** 4
+- **Active opportunities:** 5
 
 ## Today's Priorities
 
@@ -22,6 +22,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Title | Organisation | Score | Classification |
 |---|---|---|---|
 | Sr. Security Operations Manager | Carrot | 64 | Apply |
+| Senior GRC & Customer Trust Engineer | Lattice | 62 | Apply |
 | IT Manager | 1mind | 56 | Apply |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 | Apply |
 | Knowledge Engineer | Jobgether | 54 | Apply |
@@ -30,6 +31,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Title | Organisation | Score |
 |---|---|---|
 | Sr. Security Operations Manager | Carrot | 64 |
+| Senior GRC & Customer Trust Engineer | Lattice | 62 |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 |
 | Knowledge Engineer | Jobgether | 54 |
 
@@ -37,6 +39,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Title | Organisation | Score |
 |---|---|---|
 | Sr. Security Operations Manager | Carrot | 64 |
+| Senior GRC & Customer Trust Engineer | Lattice | 62 |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 |
 | Knowledge Engineer | Jobgether | 54 |
 
@@ -64,4 +67,4 @@ _No partnership opportunities open._
 
 ## Daily Summary
 
-AI for U&I is tracking 4 active pipeline item(s) worth an estimated 0 (0 probability-weighted), alongside 4 open opportunities in the funnel.
+AI for U&I is tracking 5 active pipeline item(s) worth an estimated 0 (0 probability-weighted), alongside 5 open opportunities in the funnel.

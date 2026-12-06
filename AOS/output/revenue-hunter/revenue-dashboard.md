@@ -1,12 +1,12 @@
 # Revenue Dashboard
 
-**Date:** 2026-12-05
+**Date:** 2026-12-06
 
 ## Pipeline at a Glance
 
 | Stage | Count | Weighted Value |
 |---|---|---|
-| Identified | 0 | 0 |
+| Identified | 1 | 0 |
 | Qualified | 0 | 0 |
 | In Progress | 4 | 0 |
 | Won (this quarter) | 0 | 0 |
@@ -14,13 +14,13 @@
 | Deferred | 0 | 0 |
 
 **Total weighted pipeline value:** 0  
-**Items pending a revenue estimate:** 4
+**Items pending a revenue estimate:** 5
 
 ## By Revenue Type (Service Line Performance)
 
 | Type | Open Items | Weighted Value |
 |---|---|---|
-| Consulting Project | 4 | 0 |
+| Consulting Project | 5 | 0 |
 | Enterprise Contract | 0 | 0 |
 | Workshop | 0 | 0 |
 | Speaking Engagement | 0 | 0 |
