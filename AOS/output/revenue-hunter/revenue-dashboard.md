@@ -1,14 +1,14 @@
 # Revenue Dashboard
 
-**Date:** 2026-12-06
+**Date:** 2026-12-07
 
 ## Pipeline at a Glance
 
 | Stage | Count | Weighted Value |
 |---|---|---|
-| Identified | 1 | 0 |
+| Identified | 0 | 0 |
 | Qualified | 0 | 0 |
-| In Progress | 4 | 0 |
+| In Progress | 5 | 0 |
 | Won (this quarter) | 0 | 0 |
 | Lost (this quarter) | 0 | 0 |
 | Deferred | 0 | 0 |
@@ -40,10 +40,10 @@
 
 | Item | Organisation | Last Touch | Days Stalled |
 |---|---|---|---|
-| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 75 |
-| IT Manager | 1mind | 2026-11-21 | 10 |
-| Sr. Security Operations Manager | Carrot | 2026-11-22 | 10 |
-| Knowledge Engineer | Jobgether | 2026-11-26 | 6 |
+| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 76 |
+| IT Manager | 1mind | 2026-11-21 | 11 |
+| Sr. Security Operations Manager | Carrot | 2026-11-22 | 11 |
+| Knowledge Engineer | Jobgether | 2026-11-26 | 7 |
 
 ## Won / Lost This Week
 

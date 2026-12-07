@@ -8647,6 +8647,281 @@
         "governanceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: aiGovernance, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0631",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Software Engineer",
+      "organisation": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+      "relevanceScore": 14,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0632",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "VP of Business Development and Admissions",
+      "organisation": "MeBe",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0633",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Specifications Writer - EV Construction (Anticipated Opening)",
+      "organisation": "Turner & Townsend",
+      "url": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0634",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Manager / Senior Manager - Advisory Services - Government Pricing",
+      "organisation": "IntegriChain",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0635",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Power Delivery Project Manager",
+      "organisation": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0636",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Solutions Architect, Onchain Compliance - EMEA",
+      "organisation": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0637",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Accountant",
+      "organisation": "Juniper Square",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0638",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Vice President, Spanish-Speaking Latin America",
+      "organisation": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "governanceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0639",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; HR role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0640",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; HR role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0641",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; HR role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0642",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Mainframe Systems Programmer - IMS Physical",
+      "organisation": "Ensono",
+      "url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0643",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Software Engineer, Developer Success",
+      "organisation": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0644",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "QA Lead, AI Quality Engineering",
+      "organisation": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "relevanceScore": 12,
+      "categoriesMatched": [
+        "llm",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm, rag; no penalties)."
+    },
+    {
+      "id": "rej-0645",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Director, Strategy & Operations",
+      "organisation": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0646",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Product Manager",
+      "organisation": "EULER",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0647",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "organisation": "Assignar",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0648",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Back-End Java Engineer (CX domain)",
+      "organisation": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "relevanceScore": 13,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0649",
+      "dateRejected": "2026-12-07",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Site Reliability Engineer (AWS & GCP)",
+      "organisation": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+      "relevanceScore": 8,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; no penalties)."
     }
   ]
 }
