@@ -8922,6 +8922,269 @@
         "consultingContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0650",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Equity Research Analyst, Industrials & Materials",
+      "organisation": "CFRA Research",
+      "url": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0651",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Head of Product",
+      "organisation": "Impruvon",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0652",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Product Designer - Integrations & Flow Studios",
+      "organisation": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0653",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Manager",
+      "organisation": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0654",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Product Manager - AI Builder",
+      "organisation": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0655",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Consultant - Enterprise Consulting",
+      "organisation": "Informa Group Plc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+      "relevanceScore": 26,
+      "categoriesMatched": [
+        "consultingContext",
+        "cybersecurityContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, cybersecurityContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0656",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr Counsel",
+      "organisation": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; Legal role penalty (-20); Healthcare role penalty (-20); HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0657",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0658",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0659",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Integration Engineer",
+      "organisation": "ÅURA",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20); HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0660",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; HR role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0661",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Security Engineer AI and Cloud",
+      "organisation": "SimSpace Corporation",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "relevanceScore": 35,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "cybersecurityContext",
+        "llm",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, cybersecurityContext, llm, rag; no penalties)."
+    },
+    {
+      "id": "rej-0662",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Software Engineer",
+      "organisation": "BHG Financial",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, governanceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0663",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "organisation": "CFRA Research",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0664",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff DevOps Engineer",
+      "organisation": "ProphetX",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0665",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Director",
+      "organisation": "Gravity Global",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0666",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Associate Attorney",
+      "organisation": "Meltzer Hellrung LLC",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; Legal role penalty (-20); Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0667",
+      "dateRejected": "2026-12-08",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Billing Specialist",
+      "organisation": "Meltzer Hellrung LLC",
+      "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+      "relevanceScore": 41,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext",
+        "microsoftCopilot"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext, microsoftCopilot; no penalties)."
     }
   ]
 }

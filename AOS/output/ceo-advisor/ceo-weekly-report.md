@@ -1,6 +1,6 @@
 # CEO Weekly Report
 
-**Generated:** 2026-12-07
+**Generated:** 2026-12-08
 **Window:** trailing 7 days, regenerated every run
 
 **Opportunities found this period:** 1
