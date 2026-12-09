@@ -9185,6 +9185,359 @@
         "microsoftCopilot"
       ],
       "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext, microsoftCopilot; no penalties)."
+    },
+    {
+      "id": "rej-0668",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "organisation": "M-Files",
+      "url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0669",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "DevOps Engineer - Voice",
+      "organisation": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0670",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Team Lead, DevOps Engineer (Unite Services)",
+      "organisation": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0671",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior FIPS Security Evaluator",
+      "organisation": "SGS",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0672",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Supervisor, Project Coordination Team (Pacific Time Zone)",
+      "organisation": "J.S. Held LLC",
+      "url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0673",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Engineering Manager â Backend",
+      "organisation": "Jitterbit",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0674",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Retail Business Development Manager",
+      "organisation": "NielsenIQ",
+      "url": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
+      "relevanceScore": 26,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0675",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Strategic Solutions Engineer, East",
+      "organisation": "Glean",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745",
+      "relevanceScore": 37,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "llm",
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, llm, requiredSkills; no penalties)."
+    },
+    {
+      "id": "rej-0676",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Incident & Escalation Lead- Enterprise Customers",
+      "organisation": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-escalation-lead-enterprise-customers-gitlab-1138744",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0677",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Project Manager, Automation & AI Transformation",
+      "organisation": "Ensono",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "relevanceScore": 30,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext",
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext, roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0678",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Architect, Software Engineering",
+      "organisation": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
+      "relevanceScore": 26,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0679",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "organisation": "Stripe",
+      "url": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0680",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff, Software Engineer (L4)",
+      "organisation": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0681",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Partner Manager â Reseller, AMER",
+      "organisation": "LastPass",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "consultingContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0682",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "System Engineering Manager, Commercial",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0683",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Financial Analyst",
+      "organisation": "Lyra Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: requiredSkills; Healthcare role penalty (-20); Generic analyst role penalty (-12))."
+    },
+    {
+      "id": "rej-0684",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Technical Support Expert 2",
+      "organisation": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0685",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Partner Account Executive SMB North America Region India",
+      "organisation": "JumpCloud",
+      "url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
+      "relevanceScore": 12,
+      "categoriesMatched": [
+        "aiRisk"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiRisk; no penalties)."
+    },
+    {
+      "id": "rej-0686",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Development Representative",
+      "organisation": "ECP",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0687",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Full Stack Java Engineer",
+      "organisation": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0688",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Customer Success Manager, Strategic Accounts",
+      "organisation": "ECP",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0689",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Ellucian Banner Managed Services - Project Manager",
+      "organisation": "Kastech Software Solutions Group",
+      "url": "https://remoteOK.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0690",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Early Years Product Specialist",
+      "organisation": "NECSWS",
+      "url": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
+      "relevanceScore": 30,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext",
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext, roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0691",
+      "dateRejected": "2026-12-09",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Client Executive",
+      "organisation": "Clarium",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; Healthcare role penalty (-20))."
     }
   ]
 }
