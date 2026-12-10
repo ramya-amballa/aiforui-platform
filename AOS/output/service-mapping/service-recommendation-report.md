@@ -1,6 +1,6 @@
 # Service Recommendation Report
 
-**Date:** 2026-12-06
+**Date:** 2026-12-10
 **Opportunities mapped this run:** 1
 **Not applicable this run:** 0
 
@@ -8,11 +8,11 @@
 
 | Title | Organisation | Primary Service | Engagement Type | Size | Template | Secondary Services |
 |---|---|---|---|---|---|---|
-| Senior GRC & Customer Trust Engineer | Lattice | AI Deployment Governance (ADGL) | Advisory engagement | Large (heuristic-estimate) | technology-risk-proposal-template.md | AI Governance Operating Model; AI Control Library; Fractional Governance Support |
+| Solution Data Architect | Veriforce | AI Deployment Governance (ADGL) | Advisory engagement | Large (heuristic-estimate) | ai-governance-proposal-template.md | AI Governance Operating Model; AI Control Library; Fractional Governance Support |
 
 ## Cross-Sell Opportunities
 
-- **Senior GRC & Customer Trust Engineer** (Lattice): Executive Workshop; The ADGL Methodology; Executive Capability Overview
+- **Solution Data Architect** (Veriforce): Executive Workshop; The ADGL Methodology; Executive Capability Overview
 
 ## Summary
 

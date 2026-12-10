@@ -1,19 +1,20 @@
 # CEO Weekly Report
 
-**Generated:** 2026-12-09
+**Generated:** 2026-12-10
 **Window:** trailing 7 days, regenerated every run
 
-**Opportunities found this period:** 1
+**Opportunities found this period:** 2
 
-**By classification:** Apply (1)
+**By classification:** Apply (2)
 
 **Total open pipeline value:** unestimated
 
 ## Strategic Alerts This Period
 
+- **ADGL demand increasing** — 2 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 - **No website enquiries received** — 0 website leads in the last 7 days (source: Website Intake (website-intake/leads.json))
 
 ## Strategic Recommendation
 
-Review whether the website's calls to action and page-specific context (ADGL/OPERA/Selected Engagement Areas) are converting, since Website Intake shows zero enquiries.
+Prioritise ADGL-related content and outreach this week: 2 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that.
 

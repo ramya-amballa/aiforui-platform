@@ -9538,6 +9538,196 @@
         "consultingContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: consultingContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0692",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Program Specialist II",
+      "organisation": "EVERSANA",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0693",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+      "organisation": "Coconut",
+      "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0694",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Customer Engineer",
+      "organisation": "Collibra",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
+      "relevanceScore": 34,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext",
+        "governanceContext",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext, governanceContext, rag; no penalties)."
+    },
+    {
+      "id": "rej-0695",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Customer Value Architect",
+      "organisation": "Mixpanel",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
+      "relevanceScore": 14,
+      "categoriesMatched": [
+        "consultingContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0696",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "System Engineering Manager, Strategics - FSI - UK",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0697",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0698",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Services Solutions Consultant, Advanced Services",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
+      "relevanceScore": 13,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0699",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Revenue Enablement Manager",
+      "organisation": "Salesloft",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; HR role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0700",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Marketing Demand Generation Manager, UK/Poland",
+      "organisation": "Loadsmart",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0701",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Transformation Analyst",
+      "organisation": "Onit",
+      "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "microsoftCopilot"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, microsoftCopilot; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0702",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Director of Partner Engagement",
+      "organisation": "PeopleGrove",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0703",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Compliance Analyst Licensing & Records",
+      "organisation": "Vega",
+      "url": "https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0704",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Sales Analyst",
+      "organisation": "DeepHealth",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-analyst-deephealth-1138778",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0705",
+      "dateRejected": "2026-12-10",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Player Experience Coordinator",
+      "organisation": "TransPerfect",
+      "url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }

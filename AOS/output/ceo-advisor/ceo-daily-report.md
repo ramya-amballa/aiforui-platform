@@ -1,10 +1,10 @@
 # CEO Daily Report
 
-**Date:** 2026-12-09
+**Date:** 2026-12-10
 
 ## Executive Summary
 
-Today's highest-value action is Senior Governance Risk and Compliance Analyst (RainFocus) (source: Sales Director). Revenue winnable today: unestimated; revenue at risk: unestimated; highest-value opportunity: Senior Governance Risk and Compliance Analyst (RainFocus) — unestimated. 1 strategic alert(s) this period: No website enquiries received.
+Today's highest-value action is Senior Governance Risk and Compliance Analyst (RainFocus) (source: Sales Director). Revenue winnable today: unestimated; revenue at risk: unestimated; highest-value opportunity: Senior Governance Risk and Compliance Analyst (RainFocus) — unestimated. 2 strategic alert(s) this period: ADGL demand increasing; No website enquiries received.
 
 ## Top 3 Priorities
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**1977 artifact(s)** indexed across 16 employee(s) — last built 2026-12-09T11:47:52.047114+00:00.
+**1999 artifact(s)** indexed across 16 employee(s) — last built 2026-12-10T14:40:32.533868+00:00.
 
 ## Revenue Impact
 
@@ -65,6 +65,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Strategic Alerts
 
+- **ADGL demand increasing** — 2 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 - **No website enquiries received** — 0 website leads in the last 7 days (source: Website Intake (website-intake/leads.json))
 
 ## Ignore List
@@ -76,8 +77,9 @@ Explicitly not worth today's time:
 - **Sr. Security Operations Manager (Carrot)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Knowledge Engineer (Jobgether)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Senior GRC & Customer Trust Engineer (Lattice)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
+- **Solution Data Architect (Veriforce)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 
 ## Weekly Strategic Recommendation
 
-Review whether the website's calls to action and page-specific context (ADGL/OPERA/Selected Engagement Areas) are converting, since Website Intake shows zero enquiries.
+Prioritise ADGL-related content and outreach this week: 2 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that.
 

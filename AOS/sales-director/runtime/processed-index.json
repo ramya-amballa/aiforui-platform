@@ -50,6 +50,15 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-client-outreach.md"
+    },
+    "opp-0006": {
+      "datePrepared": "2026-12-10",
+      "status": "Needs Review",
+      "packagePath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-client-outreach.md"
     }
   }
 }

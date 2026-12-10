@@ -75,6 +75,19 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0005-lattice-senior-grc-customer-trust-engineer-client-outreach.md"
+    },
+    {
+      "opportunityId": "opp-0006",
+      "title": "Solution Data Architect",
+      "organisation": "Veriforce",
+      "status": "Needs Review",
+      "qualificationVerdict": "Consider",
+      "qualificationScore": 5.2,
+      "packagePath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-client-outreach.md"
     }
   ]
 }

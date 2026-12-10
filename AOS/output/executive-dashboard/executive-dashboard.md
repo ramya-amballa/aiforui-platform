@@ -1,6 +1,6 @@
 # AOS Executive Dashboard
 
-**Generated:** 2026-12-09
+**Generated:** 2026-12-10
 
 *Read-only view over `demand-intelligence/opportunity-schema.json`, `08-Revenue-Hunter/pipeline.json` and `06-CRM/company-intelligence.json`. Regenerate with `python3 runtime/generate.py`; do not hand-edit.*
 
@@ -8,9 +8,9 @@
 
 ## Revenue
 
-- **Total pipeline value:** 0 (5 item(s) not yet estimated, excluded)
+- **Total pipeline value:** 0 (6 item(s) not yet estimated, excluded)
 - **Expected revenue (probability-weighted):** 0
-- **Active opportunities:** 5
+- **Active opportunities:** 6
 
 ## Today's Priorities
 
@@ -25,6 +25,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Senior GRC & Customer Trust Engineer | Lattice | 62 | Apply |
 | IT Manager | 1mind | 56 | Apply |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 | Apply |
+| Solution Data Architect | Veriforce | 55 | Apply |
 | Knowledge Engineer | Jobgether | 54 | Apply |
 
 ### Highest ADGL Opportunities
@@ -33,6 +34,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Sr. Security Operations Manager | Carrot | 64 |
 | Senior GRC & Customer Trust Engineer | Lattice | 62 |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 |
+| Solution Data Architect | Veriforce | 55 |
 | Knowledge Engineer | Jobgether | 54 |
 
 ### Highest AI Deployment Governance Opportunities
@@ -41,6 +43,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Sr. Security Operations Manager | Carrot | 64 |
 | Senior GRC & Customer Trust Engineer | Lattice | 62 |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 |
+| Solution Data Architect | Veriforce | 55 |
 | Knowledge Engineer | Jobgether | 54 |
 
 ## CRM
@@ -67,4 +70,4 @@ _No partnership opportunities open._
 
 ## Daily Summary
 
-AI for U&I is tracking 5 active pipeline item(s) worth an estimated 0 (0 probability-weighted), alongside 5 open opportunities in the funnel.
+AI for U&I is tracking 6 active pipeline item(s) worth an estimated 0 (0 probability-weighted), alongside 6 open opportunities in the funnel.
