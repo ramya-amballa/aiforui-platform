@@ -9728,6 +9728,245 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0706",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Design Engineer",
+      "organisation": "Coder Technologies Inc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "relevanceScore": 35,
+      "categoriesMatched": [
+        "aiGovernance",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiGovernance, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0707",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Enterprise Account Executive, UK",
+      "organisation": "Chaos",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0708",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Business Operations & Admin Coordinator",
+      "organisation": "D2B",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0709",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Financial Analyst",
+      "organisation": "Transfr",
+      "url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0710",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Security AI Solutions Engineer",
+      "organisation": "The Nielsen Company",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+      "relevanceScore": 24,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "governanceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0711",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Financial Analyst",
+      "organisation": "EVERSANA",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "microsoftCopilot"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, microsoftCopilot; no penalties)."
+    },
+    {
+      "id": "rej-0712",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "organisation": "6sense",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0713",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Enterprise Sales Engineer",
+      "organisation": "Rubrik Job Board",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0714",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Development Representative | NYC or Boston | Remote",
+      "organisation": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0715",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Virtual Care Advocate, Tier 1 (February Cohort)",
+      "organisation": "Included Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0716",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Technical Support Engineer Contract",
+      "organisation": "CertifyOS",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0717",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Amazon Marketplace Manager",
+      "organisation": "Hadley Designs",
+      "url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0718",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Product Solutions Engineer",
+      "organisation": "Oscilar",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "aiRisk",
+        "complianceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiRisk, complianceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0719",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Business Development Representative (Remote, United States EST/CST)",
+      "organisation": "M-Files",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0720",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Platform Engineer, Postgres Branching",
+      "organisation": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0721",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Detection Engineer",
+      "organisation": "Graylog",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0722",
+      "dateRejected": "2026-12-11",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Engineer",
+      "organisation": "Shortcut",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; Healthcare role penalty (-20); Isolated weak-keyword penalty (-15))."
     }
   ]
 }
