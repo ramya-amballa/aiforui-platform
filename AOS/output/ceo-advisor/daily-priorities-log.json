@@ -1779,6 +1779,30 @@
         "ADGL demand increasing",
         "No website enquiries received"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "top3": [
+        {
+          "label": "Senior Governance Risk and Compliance Analyst (RainFocus)",
+          "organisation": "RainFocus",
+          "source": "Sales Director"
+        },
+        {
+          "label": "IT Manager (1mind)",
+          "organisation": "1mind",
+          "source": "Sales Director"
+        },
+        {
+          "label": "Sr. Security Operations Manager (Carrot)",
+          "organisation": "Carrot",
+          "source": "Sales Director"
+        }
+      ],
+      "alertTypes": [
+        "ADGL demand increasing",
+        "No website enquiries received"
+      ]
     }
   ]
 }

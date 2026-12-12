@@ -9967,6 +9967,101 @@
         "llm"
       ],
       "reason": "Weak/insufficient relevance signal (matched: llm; Healthcare role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0723",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Accounting Manager",
+      "organisation": "Metabase",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0724",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Manager (Account Executives) - 100% Remote - North America",
+      "organisation": "Hostaway",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0725",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
+      "organisation": "Protective Life",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0726",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Director, Production Engineering",
+      "organisation": "Tailscale",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0727",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Partner Solutions Architect, Public Sector",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0728",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Copywriter",
+      "organisation": "Gravity Global",
+      "url": "https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0729",
+      "dateRejected": "2026-12-12",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Marketing Manager",
+      "organisation": "Coder Technologies Inc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
+      "relevanceScore": 40,
+      "categoriesMatched": [
+        "aiGovernance",
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiGovernance, companyIndustry, complianceContext, governanceContext; no penalties)."
     }
   ]
 }
