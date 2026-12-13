@@ -10062,6 +10062,270 @@
         "governanceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: aiGovernance, companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0730",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Technical Account Manager - Trackman Range",
+      "organisation": "Trackman A/S",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0731",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Greater Chicago Sales Representative",
+      "organisation": "Trackman A/S",
+      "url": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0732",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Partner Manager - Alliances (DACH)",
+      "organisation": "Datadog",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0733",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Partner Manager - Channels (AMER GSI)",
+      "organisation": "Datadog",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0734",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "National Partner Manager - Managed Services Providers (Northeast )",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0735",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Marketing Manager (maternity leave coverage)",
+      "organisation": "Salsify",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0736",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Marketing Manager, Retail",
+      "organisation": "Qualtrics",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; Healthcare role penalty (-20); HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0737",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
+      "organisation": "Qualtrics",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; Healthcare role penalty (-20); HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0738",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Revenue Management Services Advisor",
+      "organisation": "Model N",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
+      "relevanceScore": 21,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0739",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Member Support Specialist",
+      "organisation": "Lyra Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: requiredSkills; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0740",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Mechanical Engineer - US Remote",
+      "organisation": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0741",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "PV Project Director",
+      "organisation": "Ergomed",
+      "url": "https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
+      "relevanceScore": 38,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext",
+        "governanceContext",
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext, governanceContext, roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0742",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Advertising Content Intern",
+      "organisation": "Benzinga",
+      "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0743",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Engineer - Contact Center Call Routing Engineer",
+      "organisation": "BETSOL",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0744",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "organisation": "Climavision",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0745",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Revenue Operations Analyst",
+      "organisation": "QAD, Inc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0746",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Manager",
+      "organisation": "M-Files",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-m-files-1138878",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, governanceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0747",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Enterprise Account Executive - US",
+      "organisation": "AppZen",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877",
+      "relevanceScore": 21,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0748",
+      "dateRejected": "2026-12-13",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Client Success Engineer",
+      "organisation": "Lucidworks",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "consultingContext",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, consultingContext, rag; no penalties)."
     }
   ]
 }

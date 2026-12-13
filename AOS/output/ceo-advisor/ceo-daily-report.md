@@ -1,10 +1,10 @@
 # CEO Daily Report
 
-**Date:** 2026-12-12
+**Date:** 2026-12-13
 
 ## Executive Summary
 
-Today's highest-value action is Senior Governance Risk and Compliance Analyst (RainFocus) (source: Sales Director). Revenue winnable today: unestimated; revenue at risk: unestimated; highest-value opportunity: Senior Governance Risk and Compliance Analyst (RainFocus) — unestimated. 2 strategic alert(s) this period: ADGL demand increasing; No website enquiries received.
+Today's highest-value action is Senior Governance Risk and Compliance Analyst (RainFocus) (source: Sales Director). Revenue winnable today: unestimated; revenue at risk: unestimated; highest-value opportunity: Senior Governance Risk and Compliance Analyst (RainFocus) — unestimated. 1 strategic alert(s) this period: No website enquiries received.
 
 ## Top 3 Priorities
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**2027 artifact(s)** indexed across 16 employee(s) — last built 2026-12-12T14:57:41.866742+00:00.
+**2041 artifact(s)** indexed across 16 employee(s) — last built 2026-12-13T13:41:31.471827+00:00.
 
 ## Revenue Impact
 
@@ -65,7 +65,6 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Strategic Alerts
 
-- **ADGL demand increasing** — 2 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 - **No website enquiries received** — 0 website leads in the last 7 days (source: Website Intake (website-intake/leads.json))
 
 ## Ignore List
@@ -81,5 +80,5 @@ Explicitly not worth today's time:
 
 ## Weekly Strategic Recommendation
 
-Prioritise ADGL-related content and outreach this week: 2 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that.
+Review whether the website's calls to action and page-specific context (ADGL/OPERA/Selected Engagement Areas) are converting, since Website Intake shows zero enquiries.
 
