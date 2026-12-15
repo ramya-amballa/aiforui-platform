@@ -10368,6 +10368,229 @@
         "governanceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0752",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Executive, Supplier Network - 11996",
+      "organisation": "Coupa",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0753",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Enablement Manager",
+      "organisation": "Think Ahead",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0754",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Marketing QA Specialist",
+      "organisation": "ONE",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
+      "relevanceScore": 35,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext",
+        "roleResponsibilities"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext, roleResponsibilities; no penalties)."
+    },
+    {
+      "id": "rej-0755",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Business Development - Alliances",
+      "organisation": "Kyndryl",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-development-alliances-kyndryl-1138945",
+      "relevanceScore": 8,
+      "categoriesMatched": [
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0756",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Manager, Channel Sales - United Kingdom",
+      "organisation": "JumpCloud",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-channel-sales-united-kingdom-jumpcloud-1138943",
+      "relevanceScore": 22,
+      "categoriesMatched": [
+        "aiRisk",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiRisk, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0757",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Technical Account Manager",
+      "organisation": "Paxos",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942",
+      "relevanceScore": 13,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0758",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "CRO Manager E Commerce Â",
+      "organisation": "Evolve Digital GmbH",
+      "url": "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0759",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Sales Executive, Tax Workflow",
+      "organisation": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-executive-tax-workflow-thomson-reuters-1138925",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0760",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "VP Sales, Audit Workflow",
+      "organisation": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0761",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Ontologist [gn] | Actian Ontology Lab",
+      "organisation": "actian",
+      "url": "https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922",
+      "relevanceScore": 21,
+      "categoriesMatched": [
+        "companyIndustry",
+        "governanceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, governanceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0762",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Customer Success Account Manager",
+      "organisation": "Adobe",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0763",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "organisation": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+      "relevanceScore": 22,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0764",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "AI Software Engineer",
+      "organisation": "Ensono",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "relevanceScore": 38,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext",
+        "deploymentContext",
+        "llm",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext, deploymentContext, llm, rag; no penalties)."
+    },
+    {
+      "id": "rej-0765",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "organisation": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0766",
+      "dateRejected": "2026-12-15",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Sales Director - Commercial, New York",
+      "organisation": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
     }
   ]
 }

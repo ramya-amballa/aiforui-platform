@@ -1,0 +1,149 @@
+[2026-12-15T19:42:55.108923+00:00] AOS Orchestrator v1.0 — run started 2026-12-15T19:42:55.108294+00:00
+[2026-12-15T19:42:55.108967+00:00] Market Intelligence: attempt 1/3 -> 05-Market-Intelligence/runtime/monitor.py
+  EU AI Act: no feed URLs configured, skipping
+  ISO 42001: no feed URLs configured, skipping
+  NIST AI RMF: no feed URLs configured, skipping
+  DORA: no feed URLs configured, skipping
+  GDPR: no feed URLs configured, skipping
+  CBUAE: no feed URLs configured, skipping
+  RBI: no feed URLs configured, skipping
+  Microsoft AI: no feed URLs configured, skipping
+  OpenAI Enterprise: no feed URLs configured, skipping
+  Anthropic: no feed URLs configured, skipping
+  AI Security: no feed URLs configured, skipping
+  AI Governance: no feed URLs configured, skipping
+  Responsible AI: no feed URLs configured, skipping
+No new developments across any configured source. Nothing to do.
+[2026-12-15T19:42:55.469871+00:00] Market Intelligence: SUCCESS after 1 attempt(s), 0.36s
+[2026-12-15T19:42:55.470002+00:00] Website Intake Runtime: attempt 1/3 -> website-intake/runtime/generate.py
+No new website submissions in runtime/inbox/. Nothing to do.
+[2026-12-15T19:42:55.510900+00:00] Website Intake Runtime: SUCCESS after 1 attempt(s), 0.04s
+[2026-12-15T19:42:55.511048+00:00] Demand Intelligence: attempt 1/3 -> demand-intelligence/runtime/collect.py
+Collecting: demandSignals
+    Demand Signals: spaCy or its 'en_core_web_sm' model isn't installed — skipping. Run: pip install spacy && python3 -m spacy download en_core_web_sm
+Collecting: greenhouse
+  Greenhouse: no boardTokens configured, skipping (add company tokens to sources.json)
+Collecting: lever
+  Lever: no companies configured, skipping (add company slugs to sources.json)
+Collecting: ashby
+  Ashby: no jobBoardNames configured, skipping (add org names to sources.json)
+Collecting: remoteok
+Collecting: upwork
+  Upwork: connector-ready, no credentials configured — skipping
+Collecting: linkedinJobs
+  LinkedIn Jobs: connector-ready, awaiting Talent Solutions/Jobs API partner access — skipping
+Collecting: googleJobs
+  Google Jobs: connector-ready, no API credentials configured — skipping
+Collecting: wellfound
+  Wellfound: connector-ready, no known public/partner API to authenticate against yet — skipping
+Collecting: flexjobs
+  FlexJobs: connector-ready, no API credentials configured — skipping
+Collecting: uaeRecruiters
+  UAE Recruiters: no career page URLs configured, skipping
+Collecting: consultingFirms
+  Consulting Firms: no career page URLs configured, skipping
+Integration Status Dashboard written to AOS/output/demand-intelligence/integration-status-dashboard.md
+Collection Verification Report written to AOS/output/demand-intelligence/2026-12-15-collection-verification-report.md
+
+Discovered 67 postings across 12 sources; 15 are new after dedup.
+Wrote 15 new opportunities to AOS/demand-intelligence/runtime/inbox/2026-12-15-collected.json
+  [rejected] Account Executive, Supplier Network - 11996 -> relevance 0/100 — No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity.
+  [rejected] Sales Enablement Manager -> relevance 10/100 — Weak/insufficient relevance signal (matched: governanceContext; no penalties).
+  [rejected] Marketing QA Specialist -> relevance 35/100 — Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext, roleResponsibilities; no penalties).
+  [rejected] Business Development - Alliances -> relevance 8/100 — Weak/insufficient relevance signal (matched: consultingContext; no penalties).
+  [rejected] Manager, Channel Sales - United Kingdom -> relevance 22/100 — Weak/insufficient relevance signal (matched: aiRisk, complianceContext; no penalties).
+  [rejected] Senior Technical Account Manager -> relevance 13/100 — Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; no penalties).
+  [rejected] CRO Manager E Commerce Â -> relevance 0/100 — No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity.
+  [rejected] Senior Sales Executive, Tax Workflow -> relevance 33/100 — Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties).
+  [rejected] VP Sales, Audit Workflow -> relevance 33/100 — Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties).
+  [rejected] Ontologist [gn] | Actian Ontology Lab -> relevance 21/100 — Weak/insufficient relevance signal (matched: companyIndustry, governanceContext, llm; no penalties).
+  [rejected] Customer Success Account Manager -> relevance 0/100 — No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity.
+  [rejected] Senior/Staff Engineer - Agent Shield -> relevance 22/100 — Weak/insufficient relevance signal (matched: aiContext, complianceContext, llm; no penalties).
+  [rejected] AI Software Engineer -> relevance 38/100 — Weak/insufficient relevance signal (matched: complianceContext, consultingContext, deploymentContext, llm, rag; no penalties).
+  [rejected] Staff Backend Engineer, SF Extensibility and Ecosystem -> relevance 0/100 — Weak/insufficient relevance signal (matched: complianceContext; HR role penalty (-20)).
+  [rejected] Regional Sales Director - Commercial, New York -> relevance 10/100 — Weak/insufficient relevance signal (matched: governanceContext; no penalties).
+
+0 opportunities processed, 15 rejected by the relevance engine. No daily report written (nothing passed the relevance threshold).
+[2026-12-15T19:42:56.832344+00:00] Demand Intelligence: SUCCESS after 1 attempt(s), 1.32s
+[2026-12-15T19:42:56.832517+00:00] Revenue Hunter: attempt 1/3 -> revenue-hunter/runtime/generate.py
+No new pipeline entries or stage changes this run.
+
+0 opportunity-sourced entries added, 0 CRM-sourced entries added, 0 stage(s) advanced. Dashboard and forecast written to AOS/output/revenue-hunter
+[2026-12-15T19:42:56.913108+00:00] Revenue Hunter: SUCCESS after 1 attempt(s), 0.08s
+[2026-12-15T19:42:56.913203+00:00] CRM: attempt 1/3 -> crm/runtime/generate.py
+No companies on record in company-intelligence.json yet. Nothing to report.
+[2026-12-15T19:42:56.943062+00:00] CRM: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:56.943157+00:00] Service Mapping Engine: attempt 1/3 -> service-mapping/runtime/generate.py
+No new opportunities to map. Nothing to do.
+[2026-12-15T19:42:56.973614+00:00] Service Mapping Engine: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:56.973691+00:00] Sales Director: attempt 1/3 -> sales-director/runtime/prepare.py
+No new classified opportunities to prepare, and no existing packages missing their proposal files. Nothing to do.
+[2026-12-15T19:42:57.008396+00:00] Sales Director: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.008475+00:00] Account Intelligence: attempt 1/3 -> account-intelligence/runtime/generate.py
+No organisations qualified by Demand Intelligence yet. Nothing to do.
+[2026-12-15T19:42:57.042234+00:00] Account Intelligence: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.042308+00:00] Relationship Intelligence: attempt 1/3 -> relationship-intelligence/runtime/generate.py
+No relationships tracked yet in relationship-profiles.json. Nothing to do.
+[2026-12-15T19:42:57.074636+00:00] Relationship Intelligence: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.074742+00:00] Reverse Job Hunt: attempt 1/3 -> reverse-job-hunt/runtime/generate.py
+No organisations qualified by Demand Intelligence yet. Nothing to do.
+[2026-12-15T19:42:57.108288+00:00] Reverse Job Hunt: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.108376+00:00] Recruiter Intelligence: attempt 1/3 -> recruiter-intelligence/runtime/generate.py
+No recruiter or consulting-channel contacts on record yet. Nothing to do.
+[2026-12-15T19:42:57.141438+00:00] Recruiter Intelligence: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.141523+00:00] Fractional Advisory Radar: attempt 1/3 -> fractional-advisory-radar/runtime/generate.py
+No organisations qualified by Demand Intelligence yet. Nothing to do.
+[2026-12-15T19:42:57.171480+00:00] Fractional Advisory Radar: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.171549+00:00] Tender & RFP Intelligence: attempt 1/3 -> tender-intelligence/runtime/generate.py
+    Tender Intelligence: no feed URLs configured, skipping
+No tenders tracked yet. Nothing more to do.
+0 new tender(s) this run, 0 tracked overall. Report: AOS/output/tender-intelligence/2026-12-15-tender-intelligence-report.md
+[2026-12-15T19:42:57.237286+00:00] Tender & RFP Intelligence: SUCCESS after 1 attempt(s), 0.07s
+[2026-12-15T19:42:57.237388+00:00] Executive Brand Intelligence: attempt 1/3 -> executive-brand-intelligence/runtime/generate.py
+No organisations qualified by Demand Intelligence yet. Nothing to do.
+[2026-12-15T19:42:57.271582+00:00] Executive Brand Intelligence: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.271701+00:00] Delivery Intelligence: attempt 1/3 -> delivery-intelligence/runtime/generate.py
+No engagements at stage 'won' yet in pipeline.json. Nothing to do.
+[2026-12-15T19:42:57.305769+00:00] Delivery Intelligence: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.305935+00:00] Company 360: attempt 1/3 -> company-360/runtime/generate.py
+No organisations profiled yet by Demand Intelligence. Nothing to do.
+[2026-12-15T19:42:57.339119+00:00] Company 360: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.339221+00:00] Executive Memory: attempt 1/3 -> executive-memory/runtime/generate.py
+Days of CEO Advisor priority history: 134
+Recurring priorities: 3 | Recurring alerts: 3
+Lessons Learned entries: 0 | Recurring governance risks: 0
+Founder-recorded decisions: 0
+Report: AOS/output/executive-memory/2026-12-15-executive-memory-report.md
+[2026-12-15T19:42:57.370576+00:00] Executive Memory: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.370663+00:00] Market Positioning Intelligence: attempt 1/3 -> market-positioning-intelligence/runtime/generate.py
+Service demand coverage: 2/10 services validated by real demand
+Regulatory tailwinds: 0 source(s), 0 substantive development(s)
+Lost opportunities on record: 0
+Report: AOS/output/market-positioning-intelligence/2026-12-15-market-positioning-report.md
+[2026-12-15T19:42:57.401592+00:00] Market Positioning Intelligence: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.401684+00:00] Capacity Management: attempt 1/3 -> capacity-management/runtime/generate.py
+Capacity status: Available Capacity
+Active engagements: 0 (0-0 days) | Pending proposals: 0 (0-0 days)
+Weeks of committed work at 4 days/week: 0.0-0.0
+Report: AOS/output/capacity-management/2026-12-15-capacity-report.md
+[2026-12-15T19:42:57.433089+00:00] Capacity Management: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.433172+00:00] Product Manager: attempt 1/3 -> product-manager/runtime/generate.py
+No new or unscored signals from any source. Nothing to do.
+[2026-12-15T19:42:57.462904+00:00] Product Manager: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.462971+00:00] Content Director: attempt 1/3 -> content-director/runtime/generate.py
+No new signals from any source. Nothing to do.
+[2026-12-15T19:42:57.493538+00:00] Content Director: SUCCESS after 1 attempt(s), 0.03s
+[2026-12-15T19:42:57.493612+00:00] Daily Brief: attempt 1/3 -> executive-dashboard/runtime/generate.py
+Executive Dashboard written to /home/runner/work/aiforui-platform/aiforui-platform/AOS/output/executive-dashboard/executive-dashboard.md and /home/runner/work/aiforui-platform/aiforui-platform/AOS/output/executive-dashboard/executive-dashboard.html
+Daily Executive Brief archived to AOS/output/daily-briefs/2026/12/15
+[2026-12-15T19:42:57.538263+00:00] Daily Brief: SUCCESS after 1 attempt(s), 0.04s
+[2026-12-15T19:42:57.538380+00:00] Artifact Registry: attempt 1/3 -> artifact-registry/runtime/registry_builder.py
+Artifact Registry: 2069 artifact(s) indexed across 16 employee(s).
+Index written to AOS/output/artifact-registry/artifact-index.json
+[2026-12-15T19:42:57.897554+00:00] Artifact Registry: SUCCESS after 1 attempt(s), 0.36s
+[2026-12-15T19:42:57.897659+00:00] CEO Advisor: attempt 1/3 -> ceo-advisor/runtime/generate.py
+Top priority: Senior Governance Risk and Compliance Analyst (RainFocus) (Sales Director)
+Revenue winnable today: unestimated; at risk: unestimated
+1 strategic alert(s); 6 item(s) on the ignore list.
+[2026-12-15T19:42:57.960289+00:00] CEO Advisor: SUCCESS after 1 attempt(s), 0.06s
+[2026-12-15T19:42:57.961410+00:00] Run finished: SUCCESS. Report: AOS/output/orchestrator/reports/2026-12-15-daily-execution-report.md
