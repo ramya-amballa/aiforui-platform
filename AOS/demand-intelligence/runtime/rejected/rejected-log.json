@@ -10960,6 +10960,191 @@
         "consultingContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0792",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Software Engineer (UI/UX)",
+      "organisation": "FinStrat Management",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "relevanceScore": 23,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0793",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Frontend Engineer (React",
+      "organisation": "FinStrat Management",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "relevanceScore": 23,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0794",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Strategic Account Executive (Hunter)",
+      "organisation": "Salsify",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0795",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Agentic Growth & Conversion Specialist (Remote)",
+      "organisation": "Decile Group",
+      "url": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "complianceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0796",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+      "organisation": "Saviynt",
+      "url": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "relevanceScore": 41,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "cybersecurityContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, cybersecurityContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0797",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Technical Support Engineer",
+      "organisation": "Red Hat",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0798",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Lead Sales Operations Specialist",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
+      "relevanceScore": 5,
+      "categoriesMatched": [
+        "companyIndustry"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry; no penalties)."
+    },
+    {
+      "id": "rej-0799",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Executive",
+      "organisation": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0800",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
+      "relevanceScore": 19,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0801",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Manager, Growth - Corporates SMB",
+      "organisation": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-manager-growth-corporates-smb-thomson-reuters-1139045",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0802",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Corporate Account Executive (Remote, NZD)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0803",
+      "dateRejected": "2026-12-18",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Customer Success Manager (E-Invoicing)",
+      "organisation": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, consultingContext, governanceContext; no penalties)."
     }
   ]
 }
