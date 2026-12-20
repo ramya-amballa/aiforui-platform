@@ -11456,6 +11456,211 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: AI Agents) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0826",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Lifecycle Value Manager, Metca",
+      "organisation": "Everpure",
+      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0827",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "AMER: Senior Analyst Relations Manager",
+      "organisation": "Algolia",
+      "url": "https://remoteOK.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253",
+      "relevanceScore": 14,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0828",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "IT & Compliance Operations Lead",
+      "organisation": "Ethena",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext",
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext, requiredSkills; no penalties)."
+    },
+    {
+      "id": "rej-0829",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Accounting Manager",
+      "organisation": "Lemnis",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0830",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Project Coordinator",
+      "organisation": "VergeSense",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0831",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Enterprise Account Executive",
+      "organisation": "Zoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0832",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Corporate Account Executive (Remote, NZD)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0833",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "complianceContext",
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0834",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "organisation": "Motorola Solutions",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "relevanceScore": 12,
+      "categoriesMatched": [
+        "llm",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm, rag; no penalties)."
+    },
+    {
+      "id": "rej-0835",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Strategist, Customer Advocacy Programs",
+      "organisation": "Zoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0836",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "organisation": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0837",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Developer Relations Manager - WDK",
+      "organisation": "Tether Operations Limited",
+      "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+      "relevanceScore": 8,
+      "categoriesMatched": [
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: requiredSkills; no penalties)."
+    },
+    {
+      "id": "rej-0838",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0839",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Enterprise Account Executive",
+      "organisation": "Red Hat",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0840",
+      "dateRejected": "2026-12-20",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Engineering Manager",
+      "organisation": "Nectar",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: AI Agents) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }
