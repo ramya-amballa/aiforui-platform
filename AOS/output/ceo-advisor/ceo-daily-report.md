@@ -1,6 +1,6 @@
 # CEO Daily Report
 
-**Date:** 2026-12-20
+**Date:** 2026-12-21
 
 ## Executive Summary
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**2139 artifact(s)** indexed across 16 employee(s) — last built 2026-12-20T05:26:47.625080+00:00.
+**2161 artifact(s)** indexed across 16 employee(s) — last built 2026-12-21T05:59:17.073851+00:00.
 
 ## Revenue Impact
 
@@ -77,6 +77,7 @@ Explicitly not worth today's time:
 - **Knowledge Engineer (Jobgether)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Senior GRC & Customer Trust Engineer (Lattice)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Solution Data Architect (Veriforce)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
+- **Assistant General Counsel (Thomson Reuters)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 
 ## Weekly Strategic Recommendation
 

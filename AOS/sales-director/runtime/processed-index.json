@@ -59,6 +59,15 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-client-outreach.md"
+    },
+    "opp-0007": {
+      "datePrepared": "2026-12-21",
+      "status": "Needs Review",
+      "packagePath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-client-outreach.md"
     }
   }
 }

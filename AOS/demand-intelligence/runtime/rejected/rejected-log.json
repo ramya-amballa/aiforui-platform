@@ -11661,6 +11661,220 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: AI Agents) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0841",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0842",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "governanceContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0843",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Engineering Manager - Performance & Reliability",
+      "organisation": "Feedzai",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0844",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Deal Desk Senior Manager",
+      "organisation": "Airtable",
+      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0845",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Retail and CPG Account Manager",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0846",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "RVP of Enterprise Sales",
+      "organisation": "SailPoint",
+      "url": "https://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
+      "relevanceScore": 33,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "cybersecurityContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, cybersecurityContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0847",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Security Engineer â Threat Detection & Response",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+      "relevanceScore": 23,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0848",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Onboarding Engineer - MEXICO",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "relevanceScore": 5,
+      "categoriesMatched": [
+        "companyIndustry"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry; no penalties)."
+    },
+    {
+      "id": "rej-0849",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "relevanceScore": 34,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "governanceContext",
+        "llm",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext, llm, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0850",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "governanceContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0851",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "People Operations Lead",
+      "organisation": "HighLevel",
+      "url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0852",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Recruiter",
+      "organisation": "Directive",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0853",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Product Manager",
+      "organisation": "Super Dispatch",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0854",
+      "dateRejected": "2026-12-21",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Manager, Technical Accounting",
+      "organisation": "NielsenIQ",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
+      "relevanceScore": 26,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, governanceContext; no penalties)."
     }
   ]
 }

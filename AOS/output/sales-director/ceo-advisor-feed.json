@@ -88,6 +88,19 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0006-veriforce-solution-data-architect-client-outreach.md"
+    },
+    {
+      "opportunityId": "opp-0007",
+      "title": "Assistant General Counsel",
+      "organisation": "Thomson Reuters",
+      "status": "Needs Review",
+      "qualificationVerdict": "Consider",
+      "qualificationScore": 5.6,
+      "packagePath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-client-outreach.md"
     }
   ]
 }
