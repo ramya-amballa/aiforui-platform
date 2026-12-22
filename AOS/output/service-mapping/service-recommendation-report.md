@@ -1,6 +1,6 @@
 # Service Recommendation Report
 
-**Date:** 2026-12-21
+**Date:** 2026-12-22
 **Opportunities mapped this run:** 1
 **Not applicable this run:** 0
 
@@ -8,11 +8,11 @@
 
 | Title | Organisation | Primary Service | Engagement Type | Size | Template | Secondary Services |
 |---|---|---|---|---|---|---|
-| Assistant General Counsel | Thomson Reuters | AI Deployment Governance (ADGL) | Advisory engagement | Large (heuristic-estimate) | ai-governance-proposal-template.md | AI Governance Operating Model; AI Control Library; Fractional Governance Support |
+| Sr. Director, Technical Program Management - AI Systems (Remote) | CrowdStrike | AI Deployment Governance (ADGL) | Advisory engagement | Large (heuristic-estimate) | ai-governance-proposal-template.md | AI Governance Operating Model; AI Control Library; Fractional Governance Support |
 
 ## Cross-Sell Opportunities
 
-- **Assistant General Counsel** (Thomson Reuters): Executive Workshop; The ADGL Methodology; Executive Capability Overview
+- **Sr. Director, Technical Program Management - AI Systems (Remote)** (CrowdStrike): Executive Workshop; The ADGL Methodology; Executive Capability Overview
 
 ## Summary
 

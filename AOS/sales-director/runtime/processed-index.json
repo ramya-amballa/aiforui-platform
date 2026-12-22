@@ -68,6 +68,15 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0007-thomson-reuters-assistant-general-counsel-client-outreach.md"
+    },
+    "opp-0008": {
+      "datePrepared": "2026-12-22",
+      "status": "Needs Review",
+      "packagePath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-client-outreach.md"
     }
   }
 }

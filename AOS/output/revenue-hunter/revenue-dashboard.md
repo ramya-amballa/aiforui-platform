@@ -1,6 +1,6 @@
 # Revenue Dashboard
 
-**Date:** 2026-12-21
+**Date:** 2026-12-22
 
 ## Pipeline at a Glance
 
@@ -8,19 +8,19 @@
 |---|---|---|
 | Identified | 1 | 0 |
 | Qualified | 0 | 0 |
-| In Progress | 6 | 0 |
+| In Progress | 7 | 0 |
 | Won (this quarter) | 0 | 0 |
 | Lost (this quarter) | 0 | 0 |
 | Deferred | 0 | 0 |
 
 **Total weighted pipeline value:** 0  
-**Items pending a revenue estimate:** 7
+**Items pending a revenue estimate:** 8
 
 ## By Revenue Type (Service Line Performance)
 
 | Type | Open Items | Weighted Value |
 |---|---|---|
-| Consulting Project | 7 | 0 |
+| Consulting Project | 8 | 0 |
 | Enterprise Contract | 0 | 0 |
 | Workshop | 0 | 0 |
 | Speaking Engagement | 0 | 0 |
@@ -40,12 +40,12 @@
 
 | Item | Organisation | Last Touch | Days Stalled |
 |---|---|---|---|
-| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 86 |
-| IT Manager | 1mind | 2026-11-21 | 21 |
-| Sr. Security Operations Manager | Carrot | 2026-11-22 | 21 |
-| Knowledge Engineer | Jobgether | 2026-11-26 | 17 |
-| Senior GRC & Customer Trust Engineer | Lattice | 2026-12-06 | 11 |
-| Solution Data Architect | Veriforce | 2026-12-10 | 7 |
+| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 87 |
+| IT Manager | 1mind | 2026-11-21 | 22 |
+| Sr. Security Operations Manager | Carrot | 2026-11-22 | 22 |
+| Knowledge Engineer | Jobgether | 2026-11-26 | 18 |
+| Senior GRC & Customer Trust Engineer | Lattice | 2026-12-06 | 12 |
+| Solution Data Architect | Veriforce | 2026-12-10 | 8 |
 
 ## Won / Lost This Week
 
