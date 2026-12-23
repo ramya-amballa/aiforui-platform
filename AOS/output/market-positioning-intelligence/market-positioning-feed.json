@@ -9,7 +9,7 @@
   "serviceDemandCoverage": [
     {
       "service": "AI Deployment Governance (ADGL)",
-      "recommendationCount": 7
+      "recommendationCount": 8
     },
     {
       "service": "AI Governance Operating Model",

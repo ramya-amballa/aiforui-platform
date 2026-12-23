@@ -114,6 +114,19 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0008-crowdstrike-sr-director-technical-program-management-ai-systems-remote-client-outreach.md"
+    },
+    {
+      "opportunityId": "opp-0009",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "organisation": "CrowdStrike",
+      "status": "Needs Review",
+      "qualificationVerdict": "Consider",
+      "qualificationScore": 6.0,
+      "packagePath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-client-outreach.md"
     }
   ]
 }

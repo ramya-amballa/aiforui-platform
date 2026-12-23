@@ -207,6 +207,30 @@
         "The ADGL Methodology",
         "Executive Capability Overview"
       ]
+    },
+    "opp-0009": {
+      "opportunityId": "opp-0009",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "organisation": "CrowdStrike",
+      "dateMapped": "2026-12-23",
+      "notApplicable": false,
+      "notApplicableReason": null,
+      "primaryService": "AI Deployment Governance (ADGL)",
+      "primaryServiceReason": "ADGL/AI Deployment Governance domainTag",
+      "secondaryServices": [
+        "AI Governance Operating Model",
+        "AI Control Library",
+        "Fractional Governance Support"
+      ],
+      "recommendedEngagementType": "Advisory engagement",
+      "estimatedProjectSize": "Large",
+      "projectSizeBasis": "heuristic-estimate",
+      "recommendedProposalTemplate": "grc-proposal-template.md",
+      "crossSellOpportunities": [
+        "Executive Workshop",
+        "The ADGL Methodology",
+        "Executive Capability Overview"
+      ]
     }
   }
 }

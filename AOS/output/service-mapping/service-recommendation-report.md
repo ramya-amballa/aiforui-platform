@@ -1,6 +1,6 @@
 # Service Recommendation Report
 
-**Date:** 2026-12-22
+**Date:** 2026-12-23
 **Opportunities mapped this run:** 1
 **Not applicable this run:** 0
 
@@ -8,11 +8,11 @@
 
 | Title | Organisation | Primary Service | Engagement Type | Size | Template | Secondary Services |
 |---|---|---|---|---|---|---|
-| Sr. Director, Technical Program Management - AI Systems (Remote) | CrowdStrike | AI Deployment Governance (ADGL) | Advisory engagement | Large (heuristic-estimate) | ai-governance-proposal-template.md | AI Governance Operating Model; AI Control Library; Fractional Governance Support |
+| Principal Product Manager, AI Systems (Remote) | CrowdStrike | AI Deployment Governance (ADGL) | Advisory engagement | Large (heuristic-estimate) | grc-proposal-template.md | AI Governance Operating Model; AI Control Library; Fractional Governance Support |
 
 ## Cross-Sell Opportunities
 
-- **Sr. Director, Technical Program Management - AI Systems (Remote)** (CrowdStrike): Executive Workshop; The ADGL Methodology; Executive Capability Overview
+- **Principal Product Manager, AI Systems (Remote)** (CrowdStrike): Executive Workshop; The ADGL Methodology; Executive Capability Overview
 
 ## Summary
 

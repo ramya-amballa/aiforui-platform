@@ -12045,6 +12045,198 @@
         "governanceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0866",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+      "relevanceScore": 30,
+      "categoriesMatched": [
+        "aiContext",
+        "cybersecurityContext",
+        "llm",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, cybersecurityContext, llm, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0867",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Manager, Ads Ranking",
+      "organisation": "Reddit",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0868",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+      "organisation": "Reddit",
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0869",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "organisation": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0870",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "organisation": "agiloft",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "relevanceScore": 26,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0871",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Incident and Security Operations Lead",
+      "organisation": "Xsolla",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "complianceContext",
+        "cybersecurityContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, cybersecurityContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0872",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Salesforce Administrator",
+      "organisation": "Absorb",
+      "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0873",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Manager, Clinical Quality",
+      "organisation": "Reveleer",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0874",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "DevOps Engineer (Remote Opportunity)",
+      "organisation": "Mind Computing",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0875",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Quality Engineer II",
+      "organisation": "AllTrails",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG, AI Agents) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0876",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Software Delivery Manager",
+      "organisation": "Think Ahead",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Healthcare role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0877",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Associate Client Manager",
+      "organisation": "NielsenIQ",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
+      "relevanceScore": 34,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0878",
+      "dateRejected": "2026-12-23",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Manager, Workforce Management & Staff Competency",
+      "organisation": "Hi Rasmus",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
     }
   ]
 }

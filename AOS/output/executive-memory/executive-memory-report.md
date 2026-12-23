@@ -1,7 +1,7 @@
 # Executive Memory
 
-**Generated:** 2026-12-22
-**Days of CEO Advisor priority history tracked:** 141
+**Generated:** 2026-12-23
+**Days of CEO Advisor priority history tracked:** 142
 
 *A read-only aggregator — every pattern below is counted from real, already-computed data. Nothing here is a new score or a fabricated pattern.*
 
@@ -9,15 +9,16 @@
 
 ## Recurring Priorities (CEO Advisor's own history)
 
-- **RainFocus** — Top 3 on 120 day(s)
-- **1mind** — Top 3 on 30 day(s)
-- **Carrot** — Top 3 on 29 day(s)
+- **RainFocus** — Top 3 on 121 day(s)
+- **1mind** — Top 3 on 31 day(s)
+- **Carrot** — Top 3 on 30 day(s)
 
 ## Recurring Alert Types
 
-- **No website enquiries received** — fired on 141 day(s)
-- **ADGL demand increasing** — fired on 6 day(s)
+- **No website enquiries received** — fired on 142 day(s)
+- **ADGL demand increasing** — fired on 7 day(s)
 - **Product opportunity detected** — fired on 2 day(s)
+- **Consulting demand shift** — fired on 2 day(s)
 
 ---
 

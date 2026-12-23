@@ -173,11 +173,31 @@
       "strategicValue": 6.0,
       "score": 52,
       "band": "Active",
-      "stage": "identified",
+      "stage": "in-progress",
       "owner": "Ramya",
       "lastTouch": "2026-12-22",
       "nextAction": "Leave it, next scheduled touch stands.",
       "nextActionDue": "2026-12-29",
+      "expectedCloseDate": null
+    },
+    {
+      "id": "rev-0009",
+      "dateAdded": "2026-12-23",
+      "type": "Consulting Project",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "organisation": "CrowdStrike",
+      "sourceRef": "opp-0009",
+      "expectedRevenue": "Not yet estimated",
+      "probabilityOfSuccess": 4.0,
+      "effortRequired": 7.0,
+      "strategicValue": 10.0,
+      "score": 58,
+      "band": "Active",
+      "stage": "identified",
+      "owner": "Ramya",
+      "lastTouch": "2026-12-23",
+      "nextAction": "Leave it, next scheduled touch stands.",
+      "nextActionDue": "2026-12-30",
       "expectedCloseDate": null
     }
   ]
