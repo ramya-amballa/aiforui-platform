@@ -10,36 +10,36 @@
   "recurringPriorities": [
     {
       "organisation": "RainFocus",
-      "daysInTop3": 121
+      "daysInTop3": 122
     },
     {
       "organisation": "1mind",
-      "daysInTop3": 31
+      "daysInTop3": 32
     },
     {
       "organisation": "Carrot",
-      "daysInTop3": 30
+      "daysInTop3": 31
     }
   ],
   "recurringAlerts": [
     {
       "alertType": "No website enquiries received",
-      "daysFired": 142
+      "daysFired": 143
     },
     {
       "alertType": "ADGL demand increasing",
-      "daysFired": 7
+      "daysFired": 8
     },
     {
       "alertType": "Product opportunity detected",
-      "daysFired": 2
+      "daysFired": 3
     },
     {
       "alertType": "Consulting demand shift",
-      "daysFired": 2
+      "daysFired": 3
     }
   ],
-  "daysTracked": 142,
+  "daysTracked": 143,
   "lessonsLearnedLibrary": [],
   "recurringGovernanceRisks": [],
   "founderDecisions": []

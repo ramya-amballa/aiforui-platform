@@ -1,10 +1,10 @@
 # CEO Daily Report
 
-**Date:** 2026-12-23
+**Date:** 2026-12-24
 
 ## Executive Summary
 
-Today's highest-value action is Senior Governance Risk and Compliance Analyst (RainFocus) (source: Sales Director). Revenue winnable today: unestimated; revenue at risk: unestimated; highest-value opportunity: Senior Governance Risk and Compliance Analyst (RainFocus) — unestimated. 6 strategic alert(s) this period: ADGL demand increasing; No website enquiries received; Product opportunity detected; Product opportunity detected; Product opportunity detected; Consulting demand shift.
+Today's highest-value action is Senior Governance Risk and Compliance Analyst (RainFocus) (source: Sales Director). Revenue winnable today: unestimated; revenue at risk: unestimated; highest-value opportunity: Senior Governance Risk and Compliance Analyst (RainFocus) — unestimated. 5 strategic alert(s) this period: ADGL demand increasing; No website enquiries received; Product opportunity detected; Product opportunity detected; Product opportunity detected.
 
 ## Top 3 Priorities
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**2205 artifact(s)** indexed across 16 employee(s) — last built 2026-12-23T06:21:31.691485+00:00.
+**2219 artifact(s)** indexed across 16 employee(s) — last built 2026-12-24T06:30:38.315383+00:00.
 
 ## Revenue Impact
 
@@ -65,12 +65,11 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Strategic Alerts
 
-- **ADGL demand increasing** — 3 ADGL/AI Deployment Governance opportunities in the last 7 days vs 1 in the 7 days before that (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
+- **ADGL demand increasing** — 3 ADGL/AI Deployment Governance opportunities in the last 7 days vs 0 in the 7 days before that (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 - **No website enquiries received** — 0 website leads in the last 7 days (source: Website Intake (website-intake/leads.json))
 - **Product opportunity detected** — "AI Governance" appeared in 3 opportunities in the last 7 days — a recurring pattern worth a productised offer (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 - **Product opportunity detected** — "ADGL" appeared in 3 opportunities in the last 7 days — a recurring pattern worth a productised offer (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 - **Product opportunity detected** — "AI Deployment Governance" appeared in 3 opportunities in the last 7 days — a recurring pattern worth a productised offer (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
-- **Consulting demand shift** — "Apply" classification doubled: 3 in the last 7 days vs 1 before (source: Demand Intelligence (demand-intelligence/opportunity-schema.json))
 
 ## Ignore List
 
