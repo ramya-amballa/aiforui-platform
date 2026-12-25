@@ -1,6 +1,6 @@
 # Revenue Dashboard
 
-**Date:** 2026-12-24
+**Date:** 2026-12-25
 
 ## Pipeline at a Glance
 
@@ -40,12 +40,12 @@
 
 | Item | Organisation | Last Touch | Days Stalled |
 |---|---|---|---|
-| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 89 |
-| IT Manager | 1mind | 2026-11-21 | 24 |
-| Sr. Security Operations Manager | Carrot | 2026-11-22 | 24 |
-| Knowledge Engineer | Jobgether | 2026-11-26 | 20 |
-| Senior GRC & Customer Trust Engineer | Lattice | 2026-12-06 | 14 |
-| Solution Data Architect | Veriforce | 2026-12-10 | 10 |
+| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 90 |
+| IT Manager | 1mind | 2026-11-21 | 25 |
+| Sr. Security Operations Manager | Carrot | 2026-11-22 | 25 |
+| Knowledge Engineer | Jobgether | 2026-11-26 | 21 |
+| Senior GRC & Customer Trust Engineer | Lattice | 2026-12-06 | 15 |
+| Solution Data Architect | Veriforce | 2026-12-10 | 11 |
 
 ## Won / Lost This Week
 

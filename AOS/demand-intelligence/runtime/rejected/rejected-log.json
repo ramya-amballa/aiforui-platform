@@ -12548,6 +12548,382 @@
         "complianceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0900",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "CUDA Python Technical Product Manager",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0901",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Security Advisor II, Falcon Complete (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
+      "relevanceScore": 36,
+      "categoriesMatched": [
+        "complianceContext",
+        "consultingContext",
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, consultingContext, cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0902",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Intel Public Relations Specialist (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0903",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Order Operations Analyst",
+      "organisation": "Juniper Square",
+      "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20); HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0904",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Customer Reliability Engineer",
+      "organisation": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0905",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Outdoor Data Operations Contractor",
+      "organisation": "AllTrails",
+      "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0906",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Customer Reliability Engineer",
+      "organisation": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0907",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Resident Network Engineer",
+      "organisation": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0908",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Account Executive",
+      "organisation": "Mixpanel",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-mixpanel-1139495",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0909",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Executive",
+      "organisation": "Mixpanel",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0910",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Head of Product Marketing",
+      "organisation": "Lattice",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0911",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Creative Director",
+      "organisation": "Lattice",
+      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0912",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Security Engineer",
+      "organisation": "Think Ahead",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "relevanceScore": 24,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0913",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Solution Architect - US",
+      "organisation": "Stardog",
+      "url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0914",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Order Management Specialist",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-order-management-specialist-cdw-1139487",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0915",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Linux Security Engineer",
+      "organisation": "eBay",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+      "relevanceScore": 8,
+      "categoriesMatched": [
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0916",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Employee Relations Partner",
+      "organisation": "Guidewire",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0917",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Associate Systems Admin",
+      "organisation": "Unisys",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+      "relevanceScore": 15,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0918",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Associate Technical Program Manager",
+      "organisation": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0919",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Solutions Engineer, Amazon Connect",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
+      "relevanceScore": 19,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0920",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior People Operations Specialist",
+      "organisation": "Model N",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0921",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr Payroll Analyst",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-payroll-analyst-cdw-1139474",
+      "relevanceScore": 23,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "microsoftCopilot"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, microsoftCopilot; no penalties)."
+    },
+    {
+      "id": "rej-0922",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Sales Commission Analyst",
+      "organisation": "SailPoint",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473",
+      "relevanceScore": 20,
+      "categoriesMatched": [
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0923",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Trust & Safety Legal Operations Specialist - US Remote",
+      "organisation": "Hugging Face",
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "relevanceScore": 24,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, requiredSkills; no penalties)."
+    },
+    {
+      "id": "rej-0924",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "IT & Security Lead",
+      "organisation": "OpsMill",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "requiredSkills"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, requiredSkills; no penalties)."
+    },
+    {
+      "id": "rej-0925",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Information Technology Services Support Specialist",
+      "organisation": "PetVet Care Centers",
+      "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0926",
+      "dateRejected": "2026-12-25",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Corporate Account Executive",
+      "organisation": "Red Hat",
+      "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }
