@@ -12924,6 +12924,126 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0927",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Platform Professional Services Architect (Remote, MEX)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+      "relevanceScore": 42,
+      "categoriesMatched": [
+        "consultingContext",
+        "cybersecurityContext",
+        "governanceContext",
+        "llm",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, cybersecurityContext, governanceContext, llm, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0928",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Subcontractor Manager - Incident Response Services (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0929",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "organisation": "Current",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "relevanceScore": 10,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0930",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Revenue Analytics Analyst",
+      "organisation": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "relevanceScore": 16,
+      "categoriesMatched": [
+        "complianceContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0931",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "New Business Account Executive - DACH",
+      "organisation": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; HR role penalty (-20))."
+    },
+    {
+      "id": "rej-0932",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Director, Account Management - Digital Partnerships & Fintech",
+      "organisation": "Mastercard",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, cybersecurityContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0933",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Manager - Conversion Rate Optimization",
+      "organisation": "Hard Rock Digital",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0934",
+      "dateRejected": "2026-12-26",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "AI/ML Engineer",
+      "organisation": "Solvative",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "relevanceScore": 26,
+      "categoriesMatched": [
+        "aiContext",
+        "deploymentContext",
+        "llm",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, deploymentContext, llm, rag; no penalties)."
     }
   ]
 }
