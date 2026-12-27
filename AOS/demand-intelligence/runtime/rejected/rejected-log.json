@@ -13044,6 +13044,101 @@
         "rag"
       ],
       "reason": "Weak/insufficient relevance signal (matched: aiContext, deploymentContext, llm, rag; no penalties)."
+    },
+    {
+      "id": "rej-0935",
+      "dateRejected": "2026-12-27",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "relevanceScore": 49,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext",
+        "cybersecurityContext",
+        "governanceContext",
+        "requiredSkills",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext, cybersecurityContext, governanceContext, requiredSkills, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0936",
+      "dateRejected": "2026-12-27",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0937",
+      "dateRejected": "2026-12-27",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "relevanceScore": 32,
+      "categoriesMatched": [
+        "consultingContext",
+        "cybersecurityContext",
+        "llm",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: consultingContext, cybersecurityContext, llm, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0938",
+      "dateRejected": "2026-12-27",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Marketing Orchestration Manager",
+      "organisation": "Ping Identity",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0939",
+      "dateRejected": "2026-12-27",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "organisation": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry; Healthcare role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0940",
+      "dateRejected": "2026-12-27",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "CDA II",
+      "organisation": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20); Administrative role penalty (-18))."
     }
   ]
 }
