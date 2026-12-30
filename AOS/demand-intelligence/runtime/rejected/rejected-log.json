@@ -13139,6 +13139,150 @@
         "complianceContext"
       ],
       "reason": "Weak/insufficient relevance signal (matched: complianceContext; Healthcare role penalty (-20); Administrative role penalty (-18))."
+    },
+    {
+      "id": "rej-0941",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Analyst Relations Manager",
+      "organisation": "Rubrik Job Board",
+      "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "relevanceScore": 32,
+      "categoriesMatched": [
+        "aiContext",
+        "complianceContext",
+        "consultingContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, complianceContext, consultingContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0942",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Product Manager - AI Inference & Model Serving",
+      "organisation": "Mirantis",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "relevanceScore": 12,
+      "categoriesMatched": [
+        "aiContext",
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, llm; no penalties)."
+    },
+    {
+      "id": "rej-0943",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Product Manager, AI Inference Infrastructure",
+      "organisation": "Mirantis",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0944",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Specialist Adoption Architect",
+      "organisation": "Red Hat",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0945",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior HPC Networking Engineer",
+      "organisation": "Mirantis",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0946",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "organisation": "Zscaler",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+      "relevanceScore": 14,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext; no penalties)."
+    },
+    {
+      "id": "rej-0947",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Customer Experience Manager",
+      "organisation": "Protective Life",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0948",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "organisation": "PDI Technologies",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "relevanceScore": 24,
+      "categoriesMatched": [
+        "complianceContext",
+        "cybersecurityContext",
+        "rag"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: complianceContext, cybersecurityContext, rag; no penalties)."
+    },
+    {
+      "id": "rej-0949",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Technical Support Representative",
+      "organisation": "Entrata",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: governanceContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0950",
+      "dateRejected": "2026-12-30",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Network Success Manager",
+      "organisation": "Salsify",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }

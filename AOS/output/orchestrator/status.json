@@ -9,16 +9,16 @@
     "reportPath": "string — this run's Daily Execution Report, relative to the repo root",
     "logPath": "string — this run's full log, relative to the repo root"
   },
-  "startedAt": "2026-12-29T07:30:15.112773+00:00",
-  "finishedAt": "2026-12-29T07:30:17.483996+00:00",
-  "durationSeconds": 2.37,
+  "startedAt": "2026-12-30T06:56:51.489516+00:00",
+  "finishedAt": "2026-12-30T06:56:53.922417+00:00",
+  "durationSeconds": 2.43,
   "employees": [
     {
       "key": "market-intelligence",
       "name": "Market Intelligence",
       "status": "SUCCESS",
       "attempts": 1,
-      "durationSeconds": 0.44,
+      "durationSeconds": 0.43,
       "error": null,
       "outputs": []
     },
@@ -36,10 +36,11 @@
       "name": "Demand Intelligence",
       "status": "SUCCESS",
       "attempts": 1,
-      "durationSeconds": 0.73,
+      "durationSeconds": 0.74,
       "error": null,
       "outputs": [
-        "demand-intelligence/runtime/snapshots/2026-12-29-collection-snapshot.json",
+        "demand-intelligence/runtime/rejected/2026-12-30-rejected-report.md",
+        "demand-intelligence/runtime/snapshots/2026-12-30-collection-snapshot.json",
         "demand-intelligence/organisation-profiles.json",
         "output/demand-intelligence/top-organisations-this-week.json"
       ]
@@ -52,8 +53,8 @@
       "durationSeconds": 0.07,
       "error": null,
       "outputs": [
-        "output/revenue-hunter/2026-12-29-revenue-dashboard.md",
-        "output/revenue-hunter/2026-12-29-revenue-forecast.md"
+        "output/revenue-hunter/2026-12-30-revenue-dashboard.md",
+        "output/revenue-hunter/2026-12-30-revenue-forecast.md"
       ]
     },
     {
@@ -119,7 +120,7 @@
       "name": "Recruiter Intelligence",
       "status": "SUCCESS",
       "attempts": 1,
-      "durationSeconds": 0.03,
+      "durationSeconds": 0.04,
       "error": null,
       "outputs": []
     },
@@ -140,7 +141,7 @@
       "durationSeconds": 0.07,
       "error": null,
       "outputs": [
-        "output/tender-intelligence/2026-12-29-tender-intelligence-report.md",
+        "output/tender-intelligence/2026-12-30-tender-intelligence-report.md",
         "output/tender-intelligence/tender-intelligence-feed.json"
       ]
     },
@@ -176,10 +177,10 @@
       "name": "Executive Memory",
       "status": "SUCCESS",
       "attempts": 1,
-      "durationSeconds": 0.03,
+      "durationSeconds": 0.04,
       "error": null,
       "outputs": [
-        "output/executive-memory/2026-12-29-executive-memory-report.md",
+        "output/executive-memory/2026-12-30-executive-memory-report.md",
         "output/executive-memory/executive-memory-feed.json"
       ]
     },
@@ -191,7 +192,7 @@
       "durationSeconds": 0.03,
       "error": null,
       "outputs": [
-        "output/market-positioning-intelligence/2026-12-29-market-positioning-report.md",
+        "output/market-positioning-intelligence/2026-12-30-market-positioning-report.md",
         "output/market-positioning-intelligence/market-positioning-feed.json"
       ]
     },
@@ -203,7 +204,7 @@
       "durationSeconds": 0.03,
       "error": null,
       "outputs": [
-        "output/capacity-management/2026-12-29-capacity-report.md",
+        "output/capacity-management/2026-12-30-capacity-report.md",
         "output/capacity-management/capacity-feed.json"
       ]
     },
@@ -235,10 +236,10 @@
       "outputs": [
         "output/executive-dashboard/executive-dashboard.md",
         "output/executive-dashboard/executive-dashboard.html",
-        "output/executive-dashboard/2026-12-29-executive-dashboard.md",
-        "output/executive-dashboard/2026-12-29-executive-dashboard.html",
-        "output/daily-briefs/2026/12/29/executive-dashboard.md",
-        "output/daily-briefs/2026/12/29/executive-dashboard.html"
+        "output/executive-dashboard/2026-12-30-executive-dashboard.md",
+        "output/executive-dashboard/2026-12-30-executive-dashboard.html",
+        "output/daily-briefs/2026/12/30/executive-dashboard.md",
+        "output/daily-briefs/2026/12/30/executive-dashboard.html"
       ]
     },
     {
@@ -246,7 +247,7 @@
       "name": "Artifact Registry",
       "status": "SUCCESS",
       "attempts": 1,
-      "durationSeconds": 0.39,
+      "durationSeconds": 0.35,
       "error": null,
       "outputs": [
         "output/artifact-registry/artifact-index.json"
@@ -257,10 +258,10 @@
       "name": "CEO Advisor",
       "status": "SUCCESS",
       "attempts": 1,
-      "durationSeconds": 0.07,
+      "durationSeconds": 0.17,
       "error": null,
       "outputs": [
-        "output/ceo-advisor/2026-12-29-ceo-daily-report.md",
+        "output/ceo-advisor/2026-12-30-ceo-daily-report.md",
         "output/ceo-advisor/ceo-daily-report.md",
         "output/ceo-advisor/ceo-weekly-report.md",
         "output/ceo-advisor/ceo-monthly-business-review.md"
@@ -269,6 +270,6 @@
   ],
   "overallStatus": "SUCCESS",
   "failures": [],
-  "reportPath": "AOS/output/orchestrator/reports/2026-12-29-daily-execution-report.md",
-  "logPath": "AOS/output/orchestrator/logs/2026-12-29-073015-orchestrator.log"
+  "reportPath": "AOS/output/orchestrator/reports/2026-12-30-daily-execution-report.md",
+  "logPath": "AOS/output/orchestrator/logs/2026-12-30-065651-orchestrator.log"
 }

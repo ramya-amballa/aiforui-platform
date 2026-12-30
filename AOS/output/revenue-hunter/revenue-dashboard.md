@@ -1,6 +1,6 @@
 # Revenue Dashboard
 
-**Date:** 2026-12-29
+**Date:** 2026-12-30
 
 ## Pipeline at a Glance
 
@@ -40,14 +40,15 @@
 
 | Item | Organisation | Last Touch | Days Stalled |
 |---|---|---|---|
-| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 92 |
-| IT Manager | 1mind | 2026-11-21 | 27 |
-| Sr. Security Operations Manager | Carrot | 2026-11-22 | 27 |
-| Knowledge Engineer | Jobgether | 2026-11-26 | 23 |
-| Senior GRC & Customer Trust Engineer | Lattice | 2026-12-06 | 17 |
-| Solution Data Architect | Veriforce | 2026-12-10 | 13 |
-| Assistant General Counsel | Thomson Reuters | 2026-12-21 | 6 |
-| Sr. Director, Technical Program Management - AI Systems (Remote) | CrowdStrike | 2026-12-22 | 5 |
+| Senior Governance Risk and Compliance Analyst | RainFocus | 2026-08-23 | 93 |
+| IT Manager | 1mind | 2026-11-21 | 28 |
+| Sr. Security Operations Manager | Carrot | 2026-11-22 | 28 |
+| Knowledge Engineer | Jobgether | 2026-11-26 | 24 |
+| Senior GRC & Customer Trust Engineer | Lattice | 2026-12-06 | 18 |
+| Solution Data Architect | Veriforce | 2026-12-10 | 14 |
+| Assistant General Counsel | Thomson Reuters | 2026-12-21 | 7 |
+| Sr. Director, Technical Program Management - AI Systems (Remote) | CrowdStrike | 2026-12-22 | 6 |
+| Principal Product Manager, AI Systems (Remote) | CrowdStrike | 2026-12-23 | 5 |
 
 ## Won / Lost This Week
 
