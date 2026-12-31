@@ -13283,6 +13283,149 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0951",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sales Engineering Director - Emerging Markets",
+      "organisation": "Zscaler",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+      "relevanceScore": 24,
+      "categoriesMatched": [
+        "aiContext",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0952",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Director Enterprise",
+      "organisation": "Zscaler",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0953",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Insider Threat Investigator",
+      "organisation": "Robinhood",
+      "url": "https://remoteOK.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
+      "relevanceScore": 21,
+      "categoriesMatched": [
+        "aiContext",
+        "companyIndustry",
+        "complianceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext, companyIndustry, complianceContext; no penalties)."
+    },
+    {
+      "id": "rej-0954",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Lead Salesforce Developer",
+      "organisation": "Fundingo",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext; Healthcare role penalty (-20))."
+    },
+    {
+      "id": "rej-0955",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Technical Support Lead (6 Month Fixed-Term)",
+      "organisation": "ÅURA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-lead-6-month-fixed-term-oura-1139585",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0956",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Principal Enterprise Strategist - Services Engagement",
+      "organisation": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+      "relevanceScore": 23,
+      "categoriesMatched": [
+        "companyIndustry",
+        "consultingContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, consultingContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0957",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Founding Software Engineer",
+      "organisation": "Neuroscale AI",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "llm"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: llm; Healthcare role penalty (-20); HR role penalty (-20); Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0958",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Staff DevOps Eng",
+      "organisation": "Ad Hoc",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "relevanceScore": 25,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "governanceContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, governanceContext; no penalties)."
+    },
+    {
+      "id": "rej-0959",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0960",
+      "dateRejected": "2026-12-31",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "System Software Engineer",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
     }
   ]
 }
