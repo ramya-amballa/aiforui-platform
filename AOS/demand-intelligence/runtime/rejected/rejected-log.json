@@ -13426,6 +13426,103 @@
       "relevanceScore": 0,
       "categoriesMatched": [],
       "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0961",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Manager, Core Operations",
+      "organisation": "Samsara",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG, AI Agents) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0962",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Account Executive, Commercial - Private Equity",
+      "organisation": "Zscaler",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+      "relevanceScore": 0,
+      "categoriesMatched": [
+        "aiContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: aiContext; Isolated weak-keyword penalty (-15))."
+    },
+    {
+      "id": "rej-0963",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Enterprise Account Director, Department of Defense",
+      "organisation": "Yubico Inc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+      "relevanceScore": 23,
+      "categoriesMatched": [
+        "companyIndustry",
+        "complianceContext",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, complianceContext, cybersecurityContext; no penalties)."
+    },
+    {
+      "id": "rej-0964",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Advertising Account Executive",
+      "organisation": "6sense",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0965",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+      "relevanceScore": 18,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0966",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Senior Account Executive - Inbound Sales",
+      "organisation": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+      "relevanceScore": 0,
+      "categoriesMatched": [],
+      "reason": "No relevance signals matched in posting text (upstream keyword match: RAG) — likely a substring false positive upstream, not a real opportunity."
+    },
+    {
+      "id": "rej-0967",
+      "dateRejected": "2027-01-01",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Regional Sales Manager, Public Sector (Transport)",
+      "organisation": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+      "relevanceScore": 28,
+      "categoriesMatched": [
+        "cybersecurityContext",
+        "governanceContext",
+        "responsibleAi"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext, responsibleAi; no penalties)."
     }
   ]
 }
