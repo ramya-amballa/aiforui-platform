@@ -1,6 +1,6 @@
 # Market Positioning Intelligence
 
-**Generated:** 2027-01-01
+**Generated:** 2027-01-02
 
 *A read-only view of where AI for U&I's own service catalogue stands relative to real demand and regulatory signal AOS already tracks. There is no competitor, market-share or win/loss data source anywhere in AOS — see Competitive Signal below for that honest gap, stated plainly rather than filled in with an invented number.*
 
@@ -10,7 +10,7 @@
 
 How many real, already-mapped opportunities recommended each of AI for U&I's 10 catalogue services:
 
-- **AI Deployment Governance (ADGL)** — 8 recommendation(s)
+- **AI Deployment Governance (ADGL)** — 9 recommendation(s)
 - **AI Governance Operating Model** — 1 recommendation(s)
 - **AI Governance Advisory** — 0 recommendation(s)  — *not yet validated by any real opportunity*
 - **AI Risk Assessment** — 0 recommendation(s)  — *not yet validated by any real opportunity*

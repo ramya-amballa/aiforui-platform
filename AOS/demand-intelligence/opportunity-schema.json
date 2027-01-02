@@ -481,6 +481,55 @@
         "ISO 42001",
         "RAG"
       ]
+    },
+    {
+      "id": "opp-0010",
+      "dateFound": "2027-01-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Applied AI Solution Architect (Remote Opportunity)",
+      "organisation": "VetsEZ",
+      "description": "<p><span>We are currently looking for an </span><b><strong>Applied AI Solution Architect</strong></b><span> for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of Veterans Affairs (VA) CCDSO portfolio. The architect will leverage large language models (LLMs), retrieval-augmented generation (RAG), agentic AI, multimodal AI, and cloud-native technologies to address complex healthcare, claims processing, and operational challenges.</span></p><p><span>This position combines hands-on AI engineering, enterprise solution architecture, and technical leadership across the entire AI solution lifecycle, from experimentation and rapid prototyping to production deployment, evaluation, and continuous improvement. The ideal candidate brings deep experience translating emerging AI technologies into secure, scalable, production-ready solutions while mentoring engineering teams and collaborating with technical and nontechnical stakeholders.</span></p><p><span>The candidate must reside within the continental US.</span></p><p><b><strong>Responsibilities</strong></b></p><ul><li><span>Identify complex business and mission challenges that can be addressed through artificial intelligence, machine learning, and intelligent automation.</span></li><li><span>Design, develop, and prototype AI-powered solutions using LLMs, RAG, agentic AI, multimodal AI, embeddings, vector databases, and advanced retrieval techniques.</span></li><li><span>Develop proof-of-concept solutions and conduct structured experimentation to validate technical feasibility, accuracy, performance, reliability, and operational value.</span></li><li><span>Design intelligent document processing, information extraction, semantic search, reasoning, summarization, and decision-support capabilities, including evaluation frameworks for accuracy, groundedness, hallucinations, and cost-effectiveness.</span></li><li><span>Own end-to-end AI solution architecture across application, data, integration, infrastructure, and security layers, including agent orchestration, context engineering, memory management, and enterprise system integration.</span></li><li><span>Establish reusable AI architectural patterns, model-agnostic solutions, LLMOps, MLOps, and DevSecOps practices while optimizing performance, scalability, monitoring, and production reliability.</span></li><li><span>Take on additional tasks and responsibilities as needed to support team objectives and ensure the success of the project.</span></li></ul><p><b><strong>Requirements</strong></b></p><ul><li><span>Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, or a related discipline, or equivalent professional experience, with at least 8 years of experience in enterprise solution architecture and hands-on AI solution development.</span></li><li><span>Strong programming proficiency in Python, TypeScript, or equivalent modern programming languages, with experience developing and implementing production-ready AI solutions.</span></li><li><span>Practical experience with LLMs, retrieval-augmented generation (RAG), embeddings, vector databases, prompt engineering, and context engineering.</span></li><li><span>Demonstrated experience developing agentic AI solutions, tool-enabled agents, multi-agent orchestration, and AI integration workflows.</span></li><li><span>Strong understanding of machine learning, natural language processing, statistical evaluation, model benchmarking, hallucination mitigation, and AI performance optimization.</span></li><li><span>Experience designing cloud-native enterprise architectures using AWS and/or Azure, including APIs, microservices, event-driven architectures, data pipelines, and enterprise integration, with knowledge of LLMOps, MLOps, DevSecOps, CI/CD, security, and data privacy.</span></li></ul><p><b><strong>Additional Qualifications</strong></b></p><ul><li><span>Experience supporting Department of Veterans Affairs programs, federal healthcare initiatives, or other highly regulated enterprise environments.</span></li><li><span>Familiarity with healthcare interoperability standards, including FHIR and HL7, and knowledge graphs, Model Context Protocol (MCP), and advanced retrieval architectures.</span></li><li><span>Hands-on experience with AI-assisted development tools such as Cursor, GitHub Copilot, OpenAI Codex, or Claude Code, along with specification-driven software development practices.</span></li><li><span>Familiarity with the NIST AI Risk Management Framework, Responsible AI principles, federal security requirements, Authority to Operate (ATO) processes, and relevant AWS, Azure, or machine learning certifications.</span></li></ul><p><b><strong>Security Clearance Requirements</strong></b></p><ul><li><span>U.S. Citizenship is required.</span></li><li><span>All selected candidates must successfully complete a background check.</span></li><li><span>Ability to obtain and maintain a Government/Public Trust clearance, including required fingerprinting, when required for the position.</span></li></ul><p><b><strong>Benefits</strong></b></p><ul><li><span>Medical/Dental/Vision.</span></li><li><span>401k with Employer Match.</span></li><li><span>PTO + Federal Holidays.</span></li><li><span>Corporate Laptop.</span></li><li><span>Training Opportunities.</span></li><li><span>Remote Opportunity.</span></li></ul><p><span>VetsEZ is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.</span></p><p><span>Sorry, we are unable to offer sponsorship at this time.</span></p><br/><br/>Please mention the word **AWED** and tag RNDAuNzkuMjQ1LjI3 when applying to show you read the job post completely (#RNDAuNzkuMjQ1LjI3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "location": "US Only",
+      "remote": true,
+      "domainTags": [
+        "AI Governance",
+        "Technology Risk",
+        "ADGL",
+        "AI Deployment Governance"
+      ],
+      "scores": {
+        "expectedRevenue": 5.0,
+        "probabilityOfWinning": 4.0,
+        "strategicValue": 8.0,
+        "relationshipValue": 2.0,
+        "timeRequired": 7.0,
+        "geography": 8.0,
+        "remoteCompatibility": 10.0,
+        "alignmentAIforUIServices": 8.5,
+        "alignmentADGL": 5.5,
+        "alignmentOPERA": 6.0,
+        "longTermRelationshipPotential": 5.0
+      },
+      "relevanceScore": 57,
+      "priorityScore": 59,
+      "band": "Active",
+      "classification": "Apply",
+      "scopedEngagement": false,
+      "routedTo": [],
+      "status": "routed",
+      "lastTouch": "2027-01-02",
+      "nextAction": "",
+      "nextActionDue": "",
+      "notes": "",
+      "autoCollected": true,
+      "autoScored": true,
+      "matchedKeywords": [
+        "AI Risk",
+        "Responsible AI",
+        "RAG"
+      ]
     }
   ]
 }

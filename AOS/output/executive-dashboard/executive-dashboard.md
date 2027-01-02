@@ -1,6 +1,6 @@
 # AOS Executive Dashboard
 
-**Generated:** 2027-01-01
+**Generated:** 2027-01-02
 
 *Read-only view over `demand-intelligence/opportunity-schema.json`, `08-Revenue-Hunter/pipeline.json` and `06-CRM/company-intelligence.json`. Regenerate with `python3 runtime/generate.py`; do not hand-edit.*
 
@@ -8,9 +8,9 @@
 
 ## Revenue
 
-- **Total pipeline value:** 0 (9 item(s) not yet estimated, excluded)
+- **Total pipeline value:** 0 (10 item(s) not yet estimated, excluded)
 - **Expected revenue (probability-weighted):** 0
-- **Active opportunities:** 9
+- **Active opportunities:** 10
 
 ## Today's Priorities
 
@@ -25,6 +25,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Senior GRC & Customer Trust Engineer | Lattice | 62 | Apply |
 | Principal Product Manager, AI Systems (Remote) | CrowdStrike | 62 | Apply |
 | Assistant General Counsel | Thomson Reuters | 59 | Apply |
+| Applied AI Solution Architect (Remote Opportunity) | VetsEZ | 59 | Apply |
 | IT Manager | 1mind | 56 | Apply |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 | Apply |
 | Solution Data Architect | Veriforce | 55 | Apply |
@@ -38,6 +39,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Senior GRC & Customer Trust Engineer | Lattice | 62 |
 | Principal Product Manager, AI Systems (Remote) | CrowdStrike | 62 |
 | Assistant General Counsel | Thomson Reuters | 59 |
+| Applied AI Solution Architect (Remote Opportunity) | VetsEZ | 59 |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 |
 | Solution Data Architect | Veriforce | 55 |
 | Sr. Director, Technical Program Management - AI Systems (Remote) | CrowdStrike | 55 |
@@ -50,6 +52,7 @@ _No Priority-band candidates yet. Run Demand Intelligence's ingestion workflow t
 | Senior GRC & Customer Trust Engineer | Lattice | 62 |
 | Principal Product Manager, AI Systems (Remote) | CrowdStrike | 62 |
 | Assistant General Counsel | Thomson Reuters | 59 |
+| Applied AI Solution Architect (Remote Opportunity) | VetsEZ | 59 |
 | Senior Governance Risk and Compliance Analyst | RainFocus | 55 |
 | Solution Data Architect | Veriforce | 55 |
 | Sr. Director, Technical Program Management - AI Systems (Remote) | CrowdStrike | 55 |
@@ -79,4 +82,4 @@ _No partnership opportunities open._
 
 ## Daily Summary
 
-AI for U&I is tracking 9 active pipeline item(s) worth an estimated 0 (0 probability-weighted), alongside 9 open opportunities in the funnel.
+AI for U&I is tracking 10 active pipeline item(s) worth an estimated 0 (0 probability-weighted), alongside 10 open opportunities in the funnel.

@@ -86,6 +86,15 @@
       "coverLetterPath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-cover-letter.md",
       "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-recruiter-message.md",
       "clientOutreachPath": "AOS/output/sales-director/packages/opp-0009-crowdstrike-principal-product-manager-ai-systems-remote-client-outreach.md"
+    },
+    "opp-0010": {
+      "datePrepared": "2027-01-02",
+      "status": "Needs Review",
+      "packagePath": "AOS/output/sales-director/packages/opp-0010-vetsez-applied-ai-solution-architect-remote-opportunity.md",
+      "proposalPath": "AOS/output/sales-director/packages/opp-0010-vetsez-applied-ai-solution-architect-remote-opportunity-proposal.md",
+      "coverLetterPath": "AOS/output/sales-director/packages/opp-0010-vetsez-applied-ai-solution-architect-remote-opportunity-cover-letter.md",
+      "recruiterMessagePath": "AOS/output/sales-director/packages/opp-0010-vetsez-applied-ai-solution-architect-remote-opportunity-recruiter-message.md",
+      "clientOutreachPath": "AOS/output/sales-director/packages/opp-0010-vetsez-applied-ai-solution-architect-remote-opportunity-client-outreach.md"
     }
   }
 }

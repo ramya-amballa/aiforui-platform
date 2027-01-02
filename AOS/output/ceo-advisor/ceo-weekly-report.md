@@ -1,11 +1,11 @@
 # CEO Weekly Report
 
-**Generated:** 2027-01-01
+**Generated:** 2027-01-02
 **Window:** trailing 7 days, regenerated every run
 
-**Opportunities found this period:** 0
+**Opportunities found this period:** 1
 
-**By classification:** none
+**By classification:** Apply (1)
 
 **Total open pipeline value:** unestimated
 

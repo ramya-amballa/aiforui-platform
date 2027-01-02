@@ -1,6 +1,6 @@
 # CEO Daily Report
 
-**Date:** 2027-01-01
+**Date:** 2027-01-02
 
 ## Executive Summary
 
@@ -55,7 +55,7 @@ _Nothing to recommend today — Executive Brand Intelligence may not have run ye
 
 ## Artifact Registry
 
-**2331 artifact(s)** indexed across 16 employee(s) — last built 2027-01-01T07:23:56.065774+00:00.
+**2353 artifact(s)** indexed across 16 employee(s) — last built 2027-01-02T06:53:40.612939+00:00.
 
 ## Revenue Impact
 
@@ -80,6 +80,7 @@ Explicitly not worth today's time:
 - **Assistant General Counsel (Thomson Reuters)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Sr. Director, Technical Program Management - AI Systems (Remote) (CrowdStrike)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 - **Principal Product Manager, AI Systems (Remote) (CrowdStrike)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
+- **Applied AI Solution Architect (Remote Opportunity) (VetsEZ)** — Needs Review status — confirm scope before investing further preparation time (source: Sales Director (output/sales-director/ceo-advisor-feed.json))
 
 ## Weekly Strategic Recommendation
 

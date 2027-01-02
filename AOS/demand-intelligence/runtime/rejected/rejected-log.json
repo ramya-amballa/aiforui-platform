@@ -13523,6 +13523,21 @@
         "responsibleAi"
       ],
       "reason": "Weak/insufficient relevance signal (matched: cybersecurityContext, governanceContext, responsibleAi; no penalties)."
+    },
+    {
+      "id": "rej-0968",
+      "dateRejected": "2027-01-02",
+      "source": "RemoteOK",
+      "sourceCategory": "Professional Network",
+      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+      "organisation": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "relevanceScore": 13,
+      "categoriesMatched": [
+        "companyIndustry",
+        "cybersecurityContext"
+      ],
+      "reason": "Weak/insufficient relevance signal (matched: companyIndustry, cybersecurityContext; no penalties)."
     }
   ]
 }
